@@ -13,6 +13,7 @@ A calmer X app for Android, with the old Twitter look.
 - No ads
 - No Grok in the bottom bar or on posts
 - Glass bottom bar that never collapses, with the new post button beside it
+- Glass retweet, share and post menu sheets (from 1.1.0)
 - Smaller header with the Twitter bird
 - Swiping up on a video no longer jumps to the next one
 - Download button on opened posts with media

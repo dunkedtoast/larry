@@ -513,4 +513,6 @@
     <string name="morphe_settings_import_reset">X settings reset to defaults</string>
     <string name="morphe_settings_import_success">Restored %1$d X settings</string>
     <string name="morphe_settings_import_failure_parse">Could not restore X settings: %1$s</string>
+    <string name="piko_newx_glass_sheets_title">Glass sheets</string>
+    <string name="piko_newx_glass_sheets_summary">Makes the sheets that open from the bottom see-through, like the bottom bar. Restart X to apply.</string>
 </resources>

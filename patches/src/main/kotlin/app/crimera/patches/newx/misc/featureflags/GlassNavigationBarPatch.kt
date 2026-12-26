@@ -111,6 +111,15 @@ val newXGlassNavigationBarPatch =
             defaultValue = true,
         )
 
+        newXToggle(
+            id = "newx.appearance.glass_sheets",
+            category = Categories.APPEARANCE,
+            strings = settingStrings("piko_newx_glass_sheets_title", summary = "piko_newx_glass_sheets_summary"),
+            order = 60,
+            defaultValue = true,
+            rebootApp = true,
+        )
+
         execute {
             val method =
                 requireExactlyOne(
@@ -138,7 +147,9 @@ val newXGlassNavigationBarPatch =
             dockPostButton()
             uncoverPostButton()
             scaleChatButton()
-            followButtons(effectResult = hideBarBehindReplyBox())
+            val effectResult = hideBarBehindReplyBox()
+            followButtons(effectResult)
+            patchGlassSheets(effectResult)
         }
     }
 
