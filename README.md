@@ -1,85 +1,63 @@
-<div align="center">
+# Larry
 
-<img src="https://socialify.git.ci/crimera/piko/image?forks=1&language=1&name=1&owner=1&pattern=Circuit%20Board&stargazers=1&theme=Auto" alt="piko" width="640" height="320" />
+Patches that make the X app for Android calmer and bring back the Twitter look. Built on [piko](https://github.com/crimera/piko), with its full commit history.
 
-<h1>
-    Morphe patches focused on Twitter, NewX & Instagram<br>
-    <a href="https://t.me/pikopatches">
-        <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-    </a>
-    <a href="https://crowdin.com/project/piko">
-        <img src="https://img.shields.io/badge/Crowdin-1B263B?style=for-the-badge&logo=crowdin&logoColor=white" alt="Crowdin"/>
-    </a>
-</h1>
+Larry does not contain the X app. You patch the official app on your own device.
 
-</div>
+## What Larry adds
 
-## 🕹️ Usage
+- **Glass bottom bar** that is smaller, never collapses, and has the new post button beside it
+- **Compact header** with the Twitter bird
+- **Less Grok**: gone from the bottom bar and from posts
+- **Videos stay put**: swiping up no longer jumps to the next video
+- **Download button only on opened posts** with media
+- **Shorter sidebar** without Premium, Calls, Creator Studio, Help Center and bots
+- **Likes and Bookmarks** instead of History
+- **Filters** for engagement bait, and regular expressions in keyword filters
+- **Daily time limit** reminder
+- **Twitter name, icon and opening screen**
 
-Starting with patches v3.0.0, Piko patches use [Morphe](https://morphe.software).
+Everything from piko is here too, such as removing ads, bookmark folders, translation and themes. Change what you like in **Settings and privacy > Larry Settings**.
 
-### Morphe Manager
+## Supported version
 
-Tap the button to add Piko as a patch source in Morphe Manager:
+Larry's own patches are made for and tested on X **12.54.3-prod.01**. The Instagram and older Twitter patches come from piko unchanged, apart from the name, and are not tested here.
 
-<a href="https://morphe.software/add-source?github=crimera/piko">
-  <img src="docs/images/add-to-morphe.svg" alt="Add to Morphe" height="48">
-</a>
+## Install
 
-Then patch Twitter, NewX or Instagram:
-1. Tap the app icon in Morphe Manager.
-2. Download original APKM file from ApkMirror. Do _not_ unspilt or modify the file, Morphe patches APKM directly
-3. Wait for patching to complete, install
+You need Android 10 or newer on a 64-bit ARM phone.
 
-### Morphe CLI
+1. Install [Morphe Manager](https://morphe.software).
+2. Add `https://github.com/dunkedtoast/larry` as a patch source.
+3. Download the X 12.54.3-prod.01 APKM file from APKMirror. Do not unpack it.
+4. Patch it with the default selection and install it.
+
+Or on a computer:
 
 ```sh
-java -jar cli.jar patch --patches piko.mpp input.apkm
+java -jar morphe-cli.jar patch --patches patches-1.0.0.mpp x.apkm
 ```
 
-### X-Shim
+It installs beside the official app.
 
-Starting with version `12.5.0-release.0`, X-Shim is **no longer required** to log in to Twitter or use XChat.
+### Known limits
 
-<details>
+- Google login does not work, because Google only accepts apps signed by X. Log in with a username and password.
+- Push notifications have not been tested.
+- X does not allow modified apps, so use it at your own risk.
 
-<summary>Open old information</summary>
-
-<del>
-
-To patch with Twitter version 11.88 to 12.4, you must include patches from another repo/project called [X-Shim](https://gitlab.com/inotia00/x-shim) developed by [@inotia00](https://github.com/inotia00)
-
-[➕ Add X-Shim to Morphe](https://morphe.software/add-source?gitlab=inotia00/x-shim)
-
-⚠️Important steps⚠️
-* Enable `expert mode` in Morphe Manager.
-* You must select all patches from the X Shim bundle and recommended/preferred patches from Piko. **DO NOT INCLUDE** patches from any other bundles.
-* Select "Proceed anyway" at the prompt warning of using multiple bundles.
-
-⚠️Additional Context⚠️
-
-* An active internet connection is required during patching.
-* XChat decryption and XChat video calls work. 
-* The X Shim patch only adds a compatibility shim layer and pairip is not removed.
-
-> For an up-to-date patching guide, [follow this Reddit guide](https://www.reddit.com/r/MorpheApp/comments/1r4xt24/x_twitter_can_now_be_patched_with_piko_patches/).
-
-</del>
-
-</details>
-
-## ⚙️ Patch Details
+## Patches
 
 <!-- PATCHES_START -->
-> **[v3.13.0](https://github.com/crimera/piko/releases/tag/v3.13.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;206 patches total
+> **[v1.0.0](https://github.com/dunkedtoast/larry/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;216 patches total
 <details>
-<summary>📦 NewX&nbsp;&nbsp;•&nbsp;&nbsp;56 patches</summary>
+<summary>📦 NewX&nbsp;&nbsp;•&nbsp;&nbsp;66 patches</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 12.48.1-prod.01 | 12.49.0-prod.01 | 12.50.0-prod.01 | 12.53.0-prod.01 |
-| :---: | :---: | :---: | :---: |
+| 12.48.1-prod.01 | 12.49.0-prod.01 | 12.50.0-prod.01 | 12.53.0-prod.01 | 12.54.2-prod.01 | 12.54.3-prod.01 |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -87,6 +65,7 @@ To patch with Twitter version 11.88 to 12.4, you must include patches from anoth
 | [NewX: Browse tweet object](#newx-browse-tweet-object) | Adds a debug option to browse the tweet object in NewX post menus. |  |
 | [NewX: Client-side bookmark folders](#newx-client-side-bookmark-folders) | Organize posts into local bookmark folders by long-pressing the bookmark icon, without X Premium. |  |
 | [NewX: Clone](#newx-clone) | Changes the package name and the app name. This allows you to install the patched X alongside the original X or other patched X. | • Package name<br>• App name |
+| [NewX: Compact header](#newx-compact-header) | Makes the top bar and its tabs smaller. |  |
 | [NewX: Crash logs](#newx-crash-logs) | Saves crash logs and shows a notification with share and copy actions. |  |
 | [NewX: Custom font](#newx-custom-font) | Customise font style |  |
 | [NewX: Custom sharing domain](#newx-custom-sharing-domain) | Allows for using domains like fxtwitter when sharing tweets/posts. |  |
@@ -94,22 +73,28 @@ To patch with Twitter version 11.88 to 12.4, you must include patches from anoth
 | [NewX: Customize inline actions](#newx-customize-inline-actions) | Lets you hide selected actions from NewX post action bars. |  |
 | [NewX: Customize media menu items](#newx-customize-media-menu-items) | Lets you hide selected items from the NewX photo and video long-press menu. |  |
 | [NewX: Customize navigation bar](#newx-customize-navigation-bar) | Reorder, hide, and replace NewX bottom navigation bar items. |  |
+| [NewX: Customize notification tabs](#newx-customize-notification-tabs) | Lets you hide the Priority, Mentions and Verified tabs on the notifications screen. |  |
 | [NewX: Customize post menu items](#newx-customize-post-menu-items) | Lets you hide selected items from the NewX post menu. |  |
 | [NewX: Customize profile tabs](#newx-customize-profile-tabs) | Reorder and hide the tabs shown on profile screens. |  |
 | [NewX: Customize timeline tabs](#newx-customize-timeline-tabs) | Lets you hide the For You or Following tab from the NewX home timeline. |  |
+| [NewX: Daily time limit](#newx-daily-time-limit) | Adds an optional reminder after a chosen amount of time in X each day. |  |
+| [NewX: Default video speed](#newx-default-video-speed) | Override the initial playback speed for videos. |  |
 | [NewX: Disable automatic timeline refresh](#newx-disable-automatic-timeline-refresh) | Prevents automatic timeline jumps on startup and foregrounding. |  |
 | [NewX: Disable blur effects](#newx-disable-blur-effects) | Disables Haze blur in NewX Compose UI while preserving configured fallback tint and scrim effects. |  |
 | [NewX: Disable video player scrolling](#newx-disable-video-player-scrolling) | Disables vertical swipes in the NewX video player while keeping playback controls and other gestures available. |  |
-| [NewX: Enable quality-of-life feature flags](#newx-enable-quality-of-life-feature-flags) | Enables profile Photos and Videos tabs and sharing post screenshots. |  |
+| [NewX: Enable quality-of-life feature flags](#newx-enable-quality-of-life-feature-flags) | Enables profile Photos and Videos tabs and sharing post screenshots, and opens post links and notifications in the post instead of the home timeline. |  |
 | [NewX: Feature switch overrides](#newx-feature-switch-overrides) | Adds searchable, typed NewX feature switch overrides. |  |
+| [NewX: Fewer post icons](#newx-fewer-post-icons) | Removes the Grok icons from posts and shows the download icon only on opened posts. |  |
 | [NewX: Filter For You by topic](#newx-filter-for-you-by-topic) | Restricts the NewX For You timeline to selected topics. |  |
 | [NewX: Filter posts by keyword](#newx-filter-posts-by-keyword) | Filters NewX posts using user-defined words and phrases. |  |
 | [NewX: Gallery profile Photos tab](#newx-gallery-profile-photos-tab) | Replaces the profile Photos timeline with a three-column media gallery. |  |
+| [NewX: Glass navigation bar](#newx-glass-navigation-bar) | Adds an option to use X's liquid-glass bottom navigation bar. |  |
 | [NewX: Hide AI-generated posts](#newx-hide-ai-generated-posts) | Hides selected AI-generated posts from NewX timelines. |  |
 | [NewX: Hide Discover more](#newx-hide-discover-more) | Removes the Discover more module from post-detail timelines. |  |
 | [NewX: Hide Spaces bar](#newx-hide-spaces-bar) | Hides the Spaces bar above NewX timelines. |  |
 | [NewX: Hide Videos for you](#newx-hide-videos-for-you) | Removes the Videos for you carousel from NewX timelines. |  |
 | [NewX: Hide compose button](#newx-hide-compose-button) | Hides the floating compose button on NewX timelines. |  |
+| [NewX: Hide engagement bait](#newx-hide-engagement-bait) | Hides posts written to farm likes, reposts and replies from NewX timelines. |  |
 | [NewX: Hide new posts pill](#newx-hide-new-posts-pill) | Hides the new posts pill in NewX timelines. |  |
 | [NewX: Hide post author actions](#newx-hide-post-author-actions) | Hides the Follow and Message buttons for post authors on post details. |  |
 | [NewX: Hide post dividers](#newx-hide-post-dividers) | Removes post and reply dividers shown in NewX timelines. |  |
@@ -120,12 +105,14 @@ To patch with Twitter version 11.88 to 12.4, you must include patches from anoth
 | [NewX: Hide timeline tabs bar](#newx-hide-timeline-tabs-bar) | Removes the For You and Following tabs bar from NewX home timelines, with an option to hide the add-tab (+) button. |  |
 | [NewX: Hide who to follow](#newx-hide-who-to-follow) | Hides recommended-user sections ("Who to follow") from NewX timelines and profile pages. |  |
 | [NewX: Inline download button](#newx-inline-download-button) | Adds a Download button below NewX posts and saves media to a folder you choose, with a customizable filename template. |  |
+| [NewX: Keep your place on Home](#newx-keep-your-place-on-home) | Tapping the selected Home tab no longer scrolls to the top. The top X logo still works. |  |
 | [NewX: Native text selection menu](#newx-native-text-selection-menu) | Restores Android's native floating text selection menu with Share and standard PROCESS_TEXT actions. |  |
 | [NewX: Open canonical URLs](#newx-open-canonical-urls) | Opens the expanded (canonical) URL directly when clicking links instead of the shortened t.co link. |  |
 | [NewX: Permanent share links](#newx-permanent-share-links) | Uses stable account and post IDs in shared links when enabled. |  |
 | [NewX: Redirect downloads to chosen folder](#newx-redirect-downloads-to-chosen-folder) | Saves media downloaded with NewX's own download buttons, including the gallery viewer's Save button, into the folders chosen for the download feature, using the configured filename template. |  |
 | [NewX: Remove ads](#newx-remove-ads) | Filters promoted posts and modules from NewX timelines. |  |
 | [NewX: Remove share tracking parameters](#newx-remove-share-tracking-parameters) | Adds a Links setting to remove the a= and s= attribution parameters from shared X URLs. |  |
+| [NewX: Rename History](#newx-rename-history) | Calls the History page "Likes and Bookmarks". |  |
 | [NewX: Restore Twitter branding](#newx-restore-twitter-branding) | Bring back old Twitter icons and name |  |
 | [NewX: Restore pinned home tab](#newx-restore-pinned-home-tab) | Reopens the pinned list, topic or community tab you last viewed when the app starts. |  |
 | [NewX: Restore timeline position](#newx-restore-timeline-position) | Persists supported timeline positions, then restores them after the app process restarts. |  |
@@ -137,6 +124,7 @@ To patch with Twitter version 11.88 to 12.4, you must include patches from anoth
 | [NewX: Show sensitive media](#newx-show-sensitive-media) | Shows sensitive and age-restricted media without confirmation in NewX. |  |
 | [NewX: Theme](#newx-theme) | Chooses between the original NewX colors and the Material You, high-contrast, and Dim themes. |  |
 | [NewX: Translator](#newx-translator) | Adds a Translate post-menu option and optional inline translation with free or custom translators (Google, FxTwitter, OpenAI-compatible, DeepL, LibreTranslate). |  |
+| [NewX: Twitter bird logo](#newx-twitter-bird-logo) | Shows the original Twitter bird instead of the X logo inside the app. Keeps the app's name and launcher icon. |  |
 | [NewX: Unlock color customization](#newx-unlock-color-customization) | Unlocks the built-in app color selector for non-Premium users. |  |
 | [NewX: Unlock downloads](#newx-unlock-downloads) | Unlocks media downloads and offline video saving in NewX. |  |
 
@@ -154,7 +142,7 @@ To patch with Twitter version 11.88 to 12.4, you must include patches from anoth
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Add settings](#add-settings) | Adds settings to control preferences are patching |  |
-| [Change app icon](#change-app-icon) | Adds an option in Piko settings to change the home screen icon.<br>To use your own image, select it when patching | • App icon<br>• Custom icon |
+| [Change app icon](#change-app-icon) | Adds an option in Larry settings to change the home screen icon.<br>To use your own image, select it when patching | • App icon<br>• Custom icon |
 | [Change like animation](#change-like-animation) | Change the animation to one from existing Rings like animations |  |
 | [Clone](#clone) | Changes the package name and the app name. This allows you to install the patched app alongside the original Instagram app. | • Package name<br>• App name |
 | [Copy comment](#copy-comment) | Adds buttons to copy comments and their authors' usernames on posts and reels. |  |
@@ -188,7 +176,7 @@ To patch with Twitter version 11.88 to 12.4, you must include patches from anoth
 | [Filter stories](#filter-stories) | Filter stories to hide based on different categories |  |
 | [Focus Lock](#focus-lock) | Commitment mode for cutting down on Instagram. Pick what to block (Reels, Explore) and a duration; once locked those protections are forced on and cannot be switched off. Reels shared with you still open. Unlocking early requires a 24 hour cooling-off period, and resetting or importing settings is blocked while locked. |  |
 | [Friendship status indicator](#friendship-status-indicator) | Adds a follows you back status label on the profile page and shows a detailed friendship status breakdown on click |  |
-| [Hidden chats](#hidden-chats) | Adds an option to the chat menu that moves the chat to a private inbox, opened from Piko settings. |  |
+| [Hidden chats](#hidden-chats) | Adds an option to the chat menu that moves the chat to a private inbox, opened from Larry settings. |  |
 | [Hide Reels comment bar](#hide-reels-comment-bar) | Hides the comment bar at the bottom of Reels |  |
 | [Hide feed posts](#hide-feed-posts) | Hides posts from the home feed |  |
 | [Hide follow button](#hide-follow-button) | Hides the follow button on feed posts, reels and stories. |  |
@@ -220,7 +208,7 @@ To patch with Twitter version 11.88 to 12.4, you must include patches from anoth
 | [Save deleted messages](#save-deleted-messages) | Captures incoming DMs locally as they arrive from the server and marks them when the sender deletes them. |  |
 | [Save media comment](#save-media-comment) | Adds a button to save media comments on posts and reels. |  |
 | [Send keyboard GIFs](#send-keyboard-gifs) | Sends GIFs picked in the keyboard's GIF picker as animated images in DMs |  |
-| [Theme](#theme) | On Android 12 and later, use Piko settings to customize Material You colors and toggle AMOLED | • AMOLED (Android 9–11) |
+| [Theme](#theme) | On Android 12 and later, use Larry settings to customize Material You colors and toggle AMOLED | • AMOLED (Android 9–11) |
 | [Unlock developer options](#unlock-developer-options) | Unlocks developer option by long pressing home icon |  |
 | [View DMs anonymously](#view-dms-anonymously) |  |  |
 | [View live anonymously](#view-live-anonymously) |  |  |
@@ -322,25 +310,22 @@ To patch with Twitter version 11.88 to 12.4, you must include patches from anoth
 
 <!-- PATCHES_END -->
 
-## 🛠️ Building
+## Building
 
-To build Piko patches, follow the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation).
+The build needs a GitHub token with `read:packages`, for the libraries from MorpheApp and piko-org. See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation).
 
-## Contributing
+```sh
+./gradlew buildAndroid
+```
 
-Thank you for considering contributing to Piko.
+## Credits
 
-- If you plan to add a new feature, it is recommended to open a [discussion](https://github.com/crimera/piko/discussions)
-to discuss the feature with the maintainers of Piko beforehand. This will help you determine whether
-your feature is acceptable and whether it is worth your time to implement it.
-- Please read the [contribution guidelines](CONTRIBUTING.md) before opening a pull request.
-- Development happens on the `dev` branch. Create your branch from `dev`. Submit a pull request to `dev`.
-- Our team will review your pull request and provide feedback. Once your pull request is approved,
-it will be merged into the `dev` branch and will be included in the next release of patches.
-- You can contribute translations at [Crowdin](https://crowdin.com/project/piko).
+- [piko](https://github.com/crimera/piko) by crimera and its contributors, which Larry is based on
+- oviron, Majkey25, MtndaleRedneck and yuuouu, whose open piko pull requests are included
+- [Morphe](https://morphe.software), the patcher
+
+Larry is not affiliated with X Corp., piko or Morphe.
 
 ## License
 
-[![GNU GPLv3 Image](https://www.gnu.org/graphics/gplv3-127x51.png)](http://www.gnu.org/licenses/gpl-3.0.en.html)
-
-These patches are fully FOSS redistributable and modifiable under the [GNU General Public License v3](https://www.gnu.org/licenses/gpl.html) or later.
+[GNU General Public License v3](LICENSE), like piko. Keep the [NOTICE](NOTICE) file in copies and derived works.

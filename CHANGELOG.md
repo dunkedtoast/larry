@@ -1,3 +1,9 @@
+# Larry 1.0.0 (2026-12-26)
+
+First release of Larry, based on piko 3.13.0 and its development branch. See the README for what it adds.
+
+The entries below are from piko.
+
 ## [3.13.0](https://github.com/crimera/piko/compare/v3.12.0...v3.13.0) (2026-12-24)
 
 ### 🐛 Bug Fixes
