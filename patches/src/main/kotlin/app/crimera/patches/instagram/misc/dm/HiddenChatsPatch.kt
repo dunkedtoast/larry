@@ -134,7 +134,7 @@ private fun badgeStateType(badgeType: String): String =
 val hiddenChatsPatch =
     patch(
         name = "Hidden chats",
-        description = "Adds an option to the chat menu that moves the chat to a private inbox, opened from Piko settings.",
+        description = "Adds an option to the chat menu that moves the chat to a private inbox, opened from Larry settings.",
         default = true,
     ) {
         dependsOn(chatMenuActionPatch)

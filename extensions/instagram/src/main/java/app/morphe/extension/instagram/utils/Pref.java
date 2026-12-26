@@ -51,7 +51,7 @@ public class Pref {
             SettingsBackup.reset(Utils.getContext());
             return true;
         } catch (Exception e) {
-            Logger.printException(() -> "Could not reset Piko settings", e);
+            Logger.printException(() -> "Could not reset Larry settings", e);
             return false;
         }
     }

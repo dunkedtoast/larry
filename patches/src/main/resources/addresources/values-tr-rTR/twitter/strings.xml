@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Settings Search -->
-    <string name="piko_settings_search_hint">Piko ayarlarında ara</string>
+    <string name="piko_settings_search_hint">Larry ayarlarında ara</string>
     <string name="piko_settings_search_clear">Girişi temizle</string>
     <string name="piko_settings_search_no_results">\"%s\" için sonuç bulunamadı</string>
     <!-- Premium Settings -->
@@ -251,9 +251,9 @@
     <string name="piko_pref_server_response_logging_file_overwrite_desc">Başlangıçta mevcut yanıt kayıt verilerini temizle</string>
     <!-- Backup and Restore -->
     <string name="piko_title_backup">Yedekle ve geri yükle</string>
-    <string name="piko_pref_import_settings">Piko ayarlarını içe aktar</string>
-    <string name="piko_pref_export_settings">Piko ayarlarını dışa aktar</string>
-    <string name="piko_pref_reset_settings">Piko ayarlarını sıfırla</string>
+    <string name="piko_pref_import_settings">Larry ayarlarını içe aktar</string>
+    <string name="piko_pref_export_settings">Larry ayarlarını dışa aktar</string>
+    <string name="piko_pref_reset_settings">Larry ayarlarını sıfırla</string>
     <string name="piko_pref_export_success">Dışa aktarma başarılı</string>
     <string name="piko_pref_import_success">İçe aktarma başarılı</string>
     <string name="piko_pref_export_failed">Hata: %s dışa aktarılırken hata oluştu</string>
@@ -268,7 +268,7 @@
     <string name="piko_pref_patch_info">Yama Bilgileri</string>
     <string name="piko_pref_version_info">Sürüm Bilgisi</string>
     <string name="piko_changelogs_title">Değişiklikler</string>
-    <string name="piko_debug">Piko hata ayıklama</string>
+    <string name="piko_debug">Larry hata ayıklama</string>
     <string name="piko_pref_patches">Yamalar</string>
     <string name="piko_pref_included">Dahil</string>
     <string name="piko_pref_excluded">Hariç</string>
@@ -291,7 +291,7 @@
     <string name="piko_array_light_mode">Aydınlık mod</string>
     <!-- App icon strings -->
     <string name="piko_app_icon_thanks">\@NeoFreeBird\'e, iOS uygulama simgeleri için teşekkürler</string>
-    <string name="piko_app_icon_piko_exclusive">(Piko\'ya özel)</string>
+    <string name="piko_app_icon_piko_exclusive">(Larry\'ya özel)</string>
     <!-- Category -->
     <string name="piko_app_icon_category_legacy">Eski</string>
     <string name="piko_app_icon_category_seasonal_event">Sezonluk Etkinlikler</string>
@@ -401,7 +401,7 @@ Bunları asla kimseyle paylaşmayın!
 Eğer birisi bu belirtece sahip olursa, siz oturumu kapatana kadar hesabınıza serbestçe erişebilir.
 
 Ayrıntılar için lütfen bu sayfaya başvurun:
-https://github.com/crimera/piko/blob/dev/docs/about_login_token_patch.md
+https://github.com/dunkedtoast/larry/blob/main/docs/about_login_token_patch.md
 Bu özelliği kullanmadan önce bu sayfayı okumanız tavsiye edilir. Belirteçlerin nasıl içe aktarılacağı gibi bazı önemli bilgileri içerir."</string>
     <string name="piko_login_token_select_account">Bir hesap seçin:</string>
     <string name="piko_login_token_export_copy_to_clipboard">Panoya kopyala</string>

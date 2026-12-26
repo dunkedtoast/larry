@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Piko settings icon for NewX: Piko's rounded 8-tooth gear (see the Instagram
-     piko_settings_shortcut_icon) drawn on X's 24dp stroke grid, with a P hub.
+     piko_settings_shortcut_icon) drawn on X's 24dp stroke grid, with an L hub.
      Fill-only evenOdd outlines with a 2-unit line weight, matching ic_vector_settings_stroke. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
@@ -14,5 +14,5 @@
     <path
         android:fillColor="#FF000000"
         android:fillType="evenOdd"
-        android:pathData="M9.5,8.25H12.25A2.45,2.45 0 0,1 12.25,13.15H11.5V15.75H9.5ZM11.5,10.25V11.15H12.25A0.45,0.45 0 0,0 12.25,10.25Z" />
+        android:pathData="M9.75,8.25H11.75V13.75H14.5V15.75H9.75Z" />
 </vector>

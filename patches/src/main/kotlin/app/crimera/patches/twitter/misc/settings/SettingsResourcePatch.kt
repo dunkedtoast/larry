@@ -45,7 +45,7 @@ internal val settingsResourcePatch =
 
                 val sideBtn =
                     editor.createElement("app.morphe.extension.twitter.settings.widgets.PikoSettingsButton")
-                sideBtn.setAttribute("android:text", "Piko")
+                sideBtn.setAttribute("android:text", "Larry")
                 sideBtn.setAttribute("android:textAllCaps", "false")
                 sideBtn.setAttribute("android:background", "?android:attr/selectableItemBackground")
                 sideBtn.setAttribute("android:drawableLeft", "@drawable/ic_vector_settings_stroke")

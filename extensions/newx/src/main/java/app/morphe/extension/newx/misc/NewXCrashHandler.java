@@ -92,7 +92,7 @@ public final class NewXCrashHandler implements Thread.UncaughtExceptionHandler {
     public void uncaughtException(Thread thread, Throwable throwable) {
         try {
             File report = saveCrashReport(context, throwable);
-            showToast(context, "Piko crash log saved: " + report.getName());
+            showToast(context, "Larry crash log saved: " + report.getName());
             showCrashNotification(context, report);
         } catch (Throwable ignored) {
             // The original handler must still run even if reporting fails.
@@ -207,7 +207,7 @@ public final class NewXCrashHandler implements Thread.UncaughtExceptionHandler {
         String text = shareText(report);
         Intent share = new Intent(Intent.ACTION_SEND);
         share.setType("text/plain");
-        share.putExtra(Intent.EXTRA_SUBJECT, "Piko crash log: " + report.getName());
+        share.putExtra(Intent.EXTRA_SUBJECT, "Larry crash log: " + report.getName());
         share.putExtra(Intent.EXTRA_TEXT, text != null ? text : report.getName());
         Intent chooser = Intent.createChooser(share, "Share crash log");
         return PendingIntent.getActivity(context, 1, chooser, pendingIntentFlags());
@@ -231,7 +231,7 @@ public final class NewXCrashHandler implements Thread.UncaughtExceptionHandler {
      * and reaches this handler as an uncaught throwable.
      */
     public static void testCrash(String source) {
-        throw new AssertionError("Piko requested test crash" + (source != null ? ": " + source : ""));
+        throw new AssertionError("Larry requested test crash" + (source != null ? ": " + source : ""));
     }
 
     static void showToast(Context context, String message) {
@@ -262,7 +262,7 @@ public final class NewXCrashHandler implements Thread.UncaughtExceptionHandler {
             exportToDownloads(context, pending);
         } catch (Throwable ignored) {
         }
-        showToast(context, "Piko crash detected, log saved: " + pending.getName());
+        showToast(context, "Larry crash detected, log saved: " + pending.getName());
         try {
             showCrashNotification(context, pending);
         } catch (Throwable ignored) {
@@ -283,7 +283,7 @@ public final class NewXCrashHandler implements Thread.UncaughtExceptionHandler {
         }
         String preview = readBounded(report, 512);
         builder.setSmallIcon(android.R.drawable.stat_notify_error)
-                .setContentTitle("Piko crash detected")
+                .setContentTitle("Larry crash detected")
                 .setContentText("Crash log saved: " + report.getName())
                 .setStyle(new Notification.BigTextStyle().bigText(
                         preview != null ? preview : report.getName()))
@@ -328,7 +328,7 @@ public final class NewXCrashHandler implements Thread.UncaughtExceptionHandler {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return;
         try {
             manager.createNotificationChannel(new NotificationChannel(
-                    CHANNEL_ID, "Piko crash logs", NotificationManager.IMPORTANCE_HIGH));
+                    CHANNEL_ID, "Larry crash logs", NotificationManager.IMPORTANCE_HIGH));
         } catch (Throwable ignored) {
         }
     }

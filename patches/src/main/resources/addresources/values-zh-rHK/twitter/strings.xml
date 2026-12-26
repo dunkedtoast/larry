@@ -196,9 +196,9 @@
     <string name="piko_pref_server_response_logging_file_overwrite_desc">啟動時清除現有的回應日誌數據</string>
     <!-- Backup and Restore -->
     <string name="piko_title_backup">備份和還原</string>
-    <string name="piko_pref_import_settings">匯入Piko設定</string>
-    <string name="piko_pref_export_settings">匯出Piko設定</string>
-    <string name="piko_pref_reset_settings">重置Piko設定</string>
+    <string name="piko_pref_import_settings">匯入Larry設定</string>
+    <string name="piko_pref_export_settings">匯出Larry設定</string>
+    <string name="piko_pref_reset_settings">重置Larry設定</string>
     <string name="piko_pref_export_success">匯出成功</string>
     <string name="piko_pref_import_success">匯入成功</string>
     <string name="piko_pref_export_failed">錯誤：匯出%s失敗</string>

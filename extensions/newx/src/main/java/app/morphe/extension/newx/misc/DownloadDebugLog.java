@@ -155,7 +155,7 @@ public final class DownloadDebugLog {
 
     private static String header(Context context) {
         StringBuilder builder = new StringBuilder(256);
-        builder.append("Piko download log\n")
+        builder.append("Larry download log\n")
                 .append("device: ").append(Build.MANUFACTURER).append(' ').append(Build.MODEL)
                 .append(" / Android ").append(Build.VERSION.RELEASE)
                 .append(" (SDK ").append(Build.VERSION.SDK_INT).append(")\n")

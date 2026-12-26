@@ -11,7 +11,7 @@ import app.morphe.extension.shared.Utils;
 
 public final class ServerLogExportAction implements SettingsActionHandler {
     private static final LogExporter EXPORTER = new LogExporter(
-            "Piko NewX server logs",
+            "Larry NewX server logs",
             "piko-server-logs.txt",
             "(No server errors were captured.)"
     );

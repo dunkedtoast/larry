@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="piko_newx_settings_title">Configurações Piko</string>
+    <string name="piko_newx_settings_title">Configurações Larry</string>
     <string name="piko_newx_settings_ok">Ok</string>
     <string name="piko_newx_settings_cancel">Cancelar</string>
-    <string name="piko_newx_settings_open_failed">Não foi possível abrir as configurações do Piko NewX</string>
+    <string name="piko_newx_settings_open_failed">Não foi possível abrir as configurações do Larry NewX</string>
     <string name="piko_newx_category_timeline_title">Linha do tempo</string>
     <string name="piko_newx_category_content_title">Conteúdo</string>
     <string name="piko_newx_category_appearance_title">Aparência</string>
@@ -12,7 +12,7 @@
     <string name="piko_newx_category_navigation_title">Navegação</string>
     <string name="piko_newx_category_advanced_title">Avançado</string>
     <string name="piko_newx_backup_restore_title">Backup e restauração</string>
-    <string name="piko_newx_backup_restore_summary">Salve ou restaure suas configurações do Piko NewX</string>
+    <string name="piko_newx_backup_restore_summary">Salve ou restaure suas configurações do Larry NewX</string>
     <string name="piko_newx_disable_timeline_refresh_title">Desativar atualização automática da linha do tempo</string>
     <string name="piko_newx_disable_timeline_refresh_summary">Impede saltos na linha do tempo quando o NewX inicia ou retorna ao primeiro plano</string>
     <string name="piko_newx_restore_timeline_position_title">Restaurar posição na linha do tempo</string>
@@ -282,8 +282,8 @@
     <string name="piko_newx_profile_tabs_editor_reset_confirm">Reiniciar</string>
     <string name="piko_newx_drawer_title">Itens para esconder na gaveta</string>
     <string name="piko_newx_drawer_summary">Escolha quais itens serão ocultados da gaveta de navegação do NewX</string>
-    <string name="piko_newx_show_piko_settings_in_drawer_title">Exibir as configurações do Piko no rodapé da gaveta</string>
-    <string name="piko_newx_show_piko_settings_in_drawer_summary">Adiciona um atalho para as Configurações do Piko ao rodapé da gaveta NewX</string>
+    <string name="piko_newx_show_piko_settings_in_drawer_title">Exibir as configurações do Larry no rodapé da gaveta</string>
+    <string name="piko_newx_show_piko_settings_in_drawer_summary">Adiciona um atalho para as Configurações do Larry ao rodapé da gaveta NewX</string>
     <string name="piko_newx_show_messages_in_drawer_title">Exibir mensagens na gaveta</string>
     <string name="piko_newx_show_messages_in_drawer_summary">Adiciona um atalho para Mensagens abaixo de Perfil na gaveta NewX</string>
     <string name="piko_newx_show_grok_in_drawer_title">Mostre Grok na gaveta</string>
@@ -437,10 +437,10 @@
     <string name="piko_newx_feature_switch_type_double">Duplo</string>
     <string name="piko_newx_feature_switch_type_string">String</string>
     <string name="piko_newx_feature_switch_type_list">Lista</string>
-    <string name="piko_newx_backup_title">Exportar configurações do Piko</string>
-    <string name="piko_newx_backup_summary">Salve suas configurações do Piko NewX em um arquivo JSON</string>
-    <string name="piko_newx_restore_title">Importar configurações do Piko</string>
-    <string name="piko_newx_restore_summary">Restaure as configurações do seu Piko NewX a partir de um arquivo JSON</string>
+    <string name="piko_newx_backup_title">Exportar configurações do Larry</string>
+    <string name="piko_newx_backup_summary">Salve suas configurações do Larry NewX em um arquivo JSON</string>
+    <string name="piko_newx_restore_title">Importar configurações do Larry</string>
+    <string name="piko_newx_restore_summary">Restaure as configurações do seu Larry NewX a partir de um arquivo JSON</string>
     <string name="piko_newx_backup_success">As configurações do NewX foram salvas</string>
     <string name="piko_newx_backup_failed">Não foi possível fazer backup das configurações do NewX</string>
     <string name="piko_newx_restore_failed">Não foi possível restaurar as configurações do NewX</string>

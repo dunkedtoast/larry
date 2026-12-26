@@ -315,16 +315,16 @@
     <string name="piko_navigation_tab_notifications">Notifiche</string>
     <string name="piko_navigation_tab_create">Crea</string>
     <string name="piko_navigation_saved_shortcut_label">Salvati</string>
-    <string name="piko_navigation_settings_lockout_title">Nessun pulsante impostazioni Piko</string>
-    <string name="piko_navigation_settings_lockout_message">Questa configurazione rimuove ogni voce di impostazioni Piko dalle schede visibili. Puoi ancora aprire le impostazioni Piko premendo a lungo l\'icona dell\'app e selezionando le impostazioni Piko.</string>
+    <string name="piko_navigation_settings_lockout_title">Nessun pulsante impostazioni Larry</string>
+    <string name="piko_navigation_settings_lockout_message">Questa configurazione rimuove ogni voce di impostazioni Larry dalle schede visibili. Puoi ancora aprire le impostazioni Larry premendo a lungo l\'icona dell\'app e selezionando le impostazioni Larry.</string>
     <!-- Information Section -->
     <string name="piko_category_about">Informazioni</string>
-    <string name="piko_export_pref">Esporta impostazioni Piko</string>
-    <string name="piko_import_pref">Importa impostazioni Piko</string>
-    <string name="piko_reset_pref">Ripristina impostazioni Piko</string>
-    <string name="piko_reset_pref_confirm">Ripristinare impostazioni Piko?</string>
-    <string name="piko_reset_pref_success">Ripristino impostazioni Piko</string>
-    <string name="piko_reset_pref_failed">Impossibile ripristinare le impostazioni Piko</string>
+    <string name="piko_export_pref">Esporta impostazioni Larry</string>
+    <string name="piko_import_pref">Importa impostazioni Larry</string>
+    <string name="piko_reset_pref">Ripristina impostazioni Larry</string>
+    <string name="piko_reset_pref_confirm">Ripristinare impostazioni Larry?</string>
+    <string name="piko_reset_pref_success">Ripristino impostazioni Larry</string>
+    <string name="piko_reset_pref_failed">Impossibile ripristinare le impostazioni Larry</string>
     <string name="piko_app_version">Versione dell\'app: %s</string>
     <string name="piko_patch_version">Versione patch: %s</string>
     <string name="piko_patch_info_title">Informazioni patch</string>
@@ -345,7 +345,7 @@
     <string name="piko_apply">Applica</string>
     <string name="piko_reset">Reset</string>
     <string name="piko_cancel">Annulla</string>
-    <string name="piko_debug">Debug Piko</string>
+    <string name="piko_debug">Debug Larry</string>
     <string name="piko_debug_desc">Aggiunge l\'opzione di debug per fare i test su alcuni componenti</string>
     <string name="piko_export_experiment_list">Esporta elenco sperimentale</string>
     <string name="piko_export_experiment_mappings">Esporta mappature sperimentali</string>
@@ -368,9 +368,9 @@
     <string name="piko_array_recmd_flag_state_enable">Abilita</string>
     <string name="piko_array_recmd_flag_state_disable">Disabilita</string>
     <!-- Welcome Message -->
-    <string name="piko_welcome_title">Benvenuto su Piko</string>
-    <string name="piko_welcome_message">Per migliorare la tua esperienza con Piko, consulta le impostazioni Piko e modifica le tue preferenze</string>
-    <string name="piko_goto_piko_settings">Vai alle impostazioni Piko</string>
+    <string name="piko_welcome_title">Benvenuto su Larry</string>
+    <string name="piko_welcome_message">Per migliorare la tua esperienza con Larry, consulta le impostazioni Larry e modifica le tue preferenze</string>
+    <string name="piko_goto_piko_settings">Vai alle impostazioni Larry</string>
     <string name="piko_no_internet">Connettiti a internet</string>
     <string name="piko_tap_here">Clicca qui!!</string>
     <!-- Action Bar Section -->

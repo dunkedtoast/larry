@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Settings Search -->
-    <string name="piko_settings_search_hint">搜索 Piko 设置</string>
+    <string name="piko_settings_search_hint">搜索 Larry 设置</string>
     <string name="piko_settings_search_clear">清空</string>
     <string name="piko_settings_search_no_results">未找到 “%s” 的结果</string>
     <!-- Premium Settings -->
@@ -33,7 +33,7 @@
     <string name="piko_pref_external_downloader_package_not_found">未找到外部下载器应用包名</string>
     <!-- Native -->
     <string name="piko_title_native">原生</string>
-    <string name="piko_pref_native_page_desc">这些 Piko 本机功能在帖子菜单中可用。</string>
+    <string name="piko_pref_native_page_desc">这些 Larry 本机功能在帖子菜单中可用。</string>
     <string name="piko_title_native_downloader">原生下载器</string>
     <string name="piko_title_native_downloader_toggle">启用原生下载器</string>
     <string name="piko_pref_native_downloader_autodownload_highest_video_res">自动下载最高分辨率视频</string>
@@ -251,9 +251,9 @@
     <string name="piko_pref_server_response_logging_file_overwrite_desc">启动时清除现有的响应日志数据</string>
     <!-- Backup and Restore -->
     <string name="piko_title_backup">备份和恢复</string>
-    <string name="piko_pref_import_settings">导入Piko设置</string>
-    <string name="piko_pref_export_settings">导出Piko设置</string>
-    <string name="piko_pref_reset_settings">重置Piko设置</string>
+    <string name="piko_pref_import_settings">导入Larry设置</string>
+    <string name="piko_pref_export_settings">导出Larry设置</string>
+    <string name="piko_pref_reset_settings">重置Larry设置</string>
     <string name="piko_pref_export_success">导出成功</string>
     <string name="piko_pref_import_success">导入成功</string>
     <string name="piko_pref_export_failed">错误：导出%s失败</string>
@@ -268,7 +268,7 @@
     <string name="piko_pref_patch_info">补丁信息</string>
     <string name="piko_pref_version_info">版本信息</string>
     <string name="piko_changelogs_title">变更日志</string>
-    <string name="piko_debug">Piko debug</string>
+    <string name="piko_debug">Larry debug</string>
     <string name="piko_pref_patches">补丁</string>
     <string name="piko_pref_included">包括</string>
     <string name="piko_pref_excluded">排除</string>
@@ -291,7 +291,7 @@
     <string name="piko_array_light_mode">日间模式</string>
     <!-- App icon strings -->
     <string name="piko_app_icon_thanks">感谢 @NeoFreeBird 提供 iOS 应用图标</string>
-    <string name="piko_app_icon_piko_exclusive">（Piko 独家）</string>
+    <string name="piko_app_icon_piko_exclusive">（Larry 独家）</string>
     <!-- Category -->
     <string name="piko_app_icon_category_legacy">经典</string>
     <string name="piko_app_icon_category_seasonal_event">季节活动</string>
@@ -401,7 +401,7 @@
 如果有人拥有此令牌，他们可以自由访问您的帐户，直到您退出会话。
 
 详情请参阅此页面。
-https://github.com/crimera/piko/blob/dev/docs/about_login_token_patch.md
+https://github.com/dunkedtoast/larry/blob/main/docs/about_login_token_patch.md
 建议在使用此功能之前阅读本文。它包含一些重要信息，例如如何导入令牌。"</string>
     <string name="piko_login_token_select_account">选择账号：</string>
     <string name="piko_login_token_export_copy_to_clipboard">复制到剪贴板</string>

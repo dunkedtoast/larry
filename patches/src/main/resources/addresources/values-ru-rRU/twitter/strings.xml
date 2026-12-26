@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Settings Search -->
-    <string name="piko_settings_search_hint">Поиск в настройках Piko</string>
+    <string name="piko_settings_search_hint">Поиск в настройках Larry</string>
     <string name="piko_settings_search_clear">Очистить поле</string>
     <string name="piko_settings_search_no_results">Ничего не найдено для \"%s\"</string>
     <!-- Premium Settings -->
@@ -33,7 +33,7 @@
     <string name="piko_pref_external_downloader_package_not_found">Пакет внешнего загрузчика не найден</string>
     <!-- Native -->
     <string name="piko_title_native">Нативные функции</string>
-    <string name="piko_pref_native_page_desc">Эти встроенные функции Piko доступны в меню поста.</string>
+    <string name="piko_pref_native_page_desc">Эти встроенные функции Larry доступны в меню поста.</string>
     <string name="piko_title_native_downloader">Нативное скачивание</string>
     <string name="piko_title_native_downloader_toggle">Включить нативный загрузчик</string>
     <string name="piko_pref_native_downloader_autodownload_highest_video_res">Автоматически скачивать видео в максимальном разрешении</string>
@@ -133,7 +133,7 @@
     <string name="piko_pref_round_off_numbers_desc">Округлять числа до K и M</string>
     <string name="piko_pref_debug_menu">Включить меню отладки для постов</string>
     <string name="piko_pref_quick_settings">Включить быстрый доступ</string>
-    <string name="piko_pref_quick_settings_summary">Переход в настройки Piko через боковое меню</string>
+    <string name="piko_pref_quick_settings_summary">Переход в настройки Larry через боковое меню</string>
     <string name="piko_pref_pause_search_suggestion">Приостановить подсказки поиска</string>
     <string name="piko_pref_pause_search_suggestion_desc">Подсказки поиска не будут сохраняться локально</string>
     <string name="piko_pref_search_suggestion">Скрывать подсказки поиска</string>
@@ -251,9 +251,9 @@
     <string name="piko_pref_server_response_logging_file_overwrite_desc">Очищать существующие логи ответов при запуске</string>
     <!-- Backup and Restore -->
     <string name="piko_title_backup">Бэкап и восстановление</string>
-    <string name="piko_pref_import_settings">Импорт настроек Piko</string>
-    <string name="piko_pref_export_settings">Экспорт настроек Piko</string>
-    <string name="piko_pref_reset_settings">Сбросить настройки Piko</string>
+    <string name="piko_pref_import_settings">Импорт настроек Larry</string>
+    <string name="piko_pref_export_settings">Экспорт настроек Larry</string>
+    <string name="piko_pref_reset_settings">Сбросить настройки Larry</string>
     <string name="piko_pref_export_success">Экспорт успешно завершен</string>
     <string name="piko_pref_import_success">Импорт успешно завершен</string>
     <string name="piko_pref_export_failed">Сбой: ошибка экспорта %s</string>
@@ -268,7 +268,7 @@
     <string name="piko_pref_patch_info">Информация о патче</string>
     <string name="piko_pref_version_info">Информация о версии</string>
     <string name="piko_changelogs_title">Список изменений</string>
-    <string name="piko_debug">Отладка Piko</string>
+    <string name="piko_debug">Отладка Larry</string>
     <string name="piko_pref_patches">Патчи</string>
     <string name="piko_pref_included">Применен</string>
     <string name="piko_pref_excluded">Не применен</string>
@@ -291,7 +291,7 @@
     <string name="piko_array_light_mode">Светлая тема</string>
     <!-- App icon strings -->
     <string name="piko_app_icon_thanks">Спасибо @NeoFreeBird за иконки приложений из iOS</string>
-    <string name="piko_app_icon_piko_exclusive">(Эксклюзивно для Piko)</string>
+    <string name="piko_app_icon_piko_exclusive">(Эксклюзивно для Larry)</string>
     <!-- Category -->
     <string name="piko_app_icon_category_legacy">Архивные</string>
     <string name="piko_app_icon_category_seasonal_event">Сезонные события</string>
@@ -401,7 +401,7 @@
 Если кто-то получит этот токен, он сможет свободно получить доступ к вашему аккаунту, пока вы не выйдете из сессии.
 
 Для получения подробных сведений, пожалуйста, ознакомьтесь с этой страницей:
-https://github.com/crimera/piko/blob/dev/docs/about_login_token_patch.md
+https://github.com/dunkedtoast/larry/blob/main/docs/about_login_token_patch.md
 Рекомендуется прочитать ее перед использованием этой функции. Она содержит важную информацию, например, о том, как импортировать токены."</string>
     <string name="piko_login_token_select_account">Выберите аккаунт:</string>
     <string name="piko_login_token_export_copy_to_clipboard">Копировать в буфер обмена</string>

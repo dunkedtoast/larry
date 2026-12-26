@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Settings Search -->
-    <string name="piko_settings_search_hint">Cerca impostazioni Piko</string>
+    <string name="piko_settings_search_hint">Cerca impostazioni Larry</string>
     <string name="piko_settings_search_clear">Cancella ricerca</string>
     <string name="piko_settings_search_no_results">Nessun risultato per \"%s\"</string>
     <!-- Premium Settings -->
@@ -33,7 +33,7 @@
     <string name="piko_pref_external_downloader_package_not_found">Il pacchetto dello scaricatore esterno non trovato</string>
     <!-- Native -->
     <string name="piko_title_native">Funzionalità native</string>
-    <string name="piko_pref_native_page_desc">Queste caratteristiche native di Piko sono disponibili nel menu dei post.</string>
+    <string name="piko_pref_native_page_desc">Queste caratteristiche native di Larry sono disponibili nel menu dei post.</string>
     <string name="piko_title_native_downloader">Scaricatore nativo</string>
     <string name="piko_title_native_downloader_toggle">Abilita lo scaricatore nativo</string>
     <string name="piko_pref_native_downloader_autodownload_highest_video_res">Scarica automaticamente alla risoluzione video più alta</string>
@@ -251,9 +251,9 @@
     <string name="piko_pref_server_response_logging_file_overwrite_desc">Cancella i dati del registro delle risposte esistenti all\'avvio</string>
     <!-- Backup and Restore -->
     <string name="piko_title_backup">Backup e ripristino</string>
-    <string name="piko_pref_import_settings">Importa impostazioni Piko</string>
-    <string name="piko_pref_export_settings">Esporta impostazioni Piko</string>
-    <string name="piko_pref_reset_settings">Ripristina impostazioni di Piko</string>
+    <string name="piko_pref_import_settings">Importa impostazioni Larry</string>
+    <string name="piko_pref_export_settings">Esporta impostazioni Larry</string>
+    <string name="piko_pref_reset_settings">Ripristina impostazioni di Larry</string>
     <string name="piko_pref_export_success">Esportazione riuscita</string>
     <string name="piko_pref_import_success">Importazione riuscita</string>
     <string name="piko_pref_export_failed">Errore: Esportazione %s fallita</string>
@@ -268,7 +268,7 @@
     <string name="piko_pref_patch_info">Informazioni sulle Patch</string>
     <string name="piko_pref_version_info">Informazioni sulla Versione</string>
     <string name="piko_changelogs_title">Registro delle modifiche</string>
-    <string name="piko_debug">Debug Piko</string>
+    <string name="piko_debug">Debug Larry</string>
     <string name="piko_pref_patches">Le patch</string>
     <string name="piko_pref_included">Incluso</string>
     <string name="piko_pref_excluded">Escluso</string>
@@ -291,7 +291,7 @@
     <string name="piko_array_light_mode">Modalità chiara</string>
     <!-- App icon strings -->
     <string name="piko_app_icon_thanks">Grazie a @NeoFreeBird per le icone app di iOS</string>
-    <string name="piko_app_icon_piko_exclusive">(Esclusive di Piko)</string>
+    <string name="piko_app_icon_piko_exclusive">(Esclusive di Larry)</string>
     <!-- Category -->
     <string name="piko_app_icon_category_legacy">Legacy</string>
     <string name="piko_app_icon_category_seasonal_event">Eventi Stagionali</string>
@@ -401,7 +401,7 @@ Non condividerli mai con nessuno!
 Se qualcuno ha questo token, può accedere liberamente al tuo account fino a quando non ti disconnetterai dalla sessione.
 
 Per ulteriori dettagli, puoi consultare questa pagina.
-https://github.com/crimera/piko/blob/dev/docs/about_login_token_patch.md
+https://github.com/dunkedtoast/larry/blob/main/docs/about_login_token_patch.md
 Si consiglia di leggerlo prima di usare questa funzione. Include alcune note importanti, come importare i token."</string>
     <string name="piko_login_token_select_account">Seleziona un account:</string>
     <string name="piko_login_token_export_copy_to_clipboard">Copia negli appunti</string>

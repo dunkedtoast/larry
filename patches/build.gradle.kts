@@ -17,12 +17,12 @@ configurations.configureEach {
 
 patches {
     about {
-        name = "Piko"
+        name = "Larry"
         description = "Morphe patches focused on Twitter, NewX and Instagram"
-        source = "git@github.com:crimera/piko.git"
-        author = "crimera"
+        source = "git@github.com:dunkedtoast/larry.git"
+        author = "dunkedtoast, based on piko by crimera"
         contact = "na"
-        website = "https://github.com/crimera/piko"
+        website = "https://github.com/dunkedtoast/larry"
         license = "GNU General Public License v3.0"
     }
 }

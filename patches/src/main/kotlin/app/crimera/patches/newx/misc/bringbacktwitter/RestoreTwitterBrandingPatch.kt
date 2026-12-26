@@ -340,9 +340,8 @@ val bringBackTwitterPatch =
     patch(
         name = "NewX: Restore Twitter branding",
         description = "Bring back old Twitter icons and name",
-        default = false,
     ) {
-        unsupportedOnMount(default = false)
+        unsupportedOnMount()
         compatibleWith(COMPATIBILITY_NEW_X)
         category("NewX patches")
 

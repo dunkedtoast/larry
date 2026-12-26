@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Search [open and closed issues](https://github.com/crimera/piko/issues?q=is%3Aissue) before posting.
+        Search [open and closed issues](https://github.com/dunkedtoast/larry/issues?q=is%3Aissue) before posting.
         Feature requests are accepted only for Twitter, NewX and Instagram. Keep the title prefix unchanged.
 
   - type: textarea

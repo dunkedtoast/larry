@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Settings Search -->
-    <string name="piko_settings_search_hint">Piko 설정 검색</string>
+    <string name="piko_settings_search_hint">Larry 설정 검색</string>
     <string name="piko_settings_search_clear">입력 지우기</string>
     <string name="piko_settings_search_no_results">\'%s\'에 대한 검색 결과가 없습니다</string>
     <!-- Premium Settings -->
@@ -33,7 +33,7 @@
     <string name="piko_pref_external_downloader_package_not_found">외부 다운로더 앱 패키지를 찾을 수 없습니다</string>
     <!-- Native -->
     <string name="piko_title_native">기본 기능</string>
-    <string name="piko_pref_native_page_desc">이 Piko 기본 기능은 게시물 메뉴에서 사용할 수 있습니다</string>
+    <string name="piko_pref_native_page_desc">이 Larry 기본 기능은 게시물 메뉴에서 사용할 수 있습니다</string>
     <string name="piko_title_native_downloader">기본 다운로더</string>
     <string name="piko_title_native_downloader_toggle">기본 다운로더 활성화하기</string>
     <string name="piko_pref_native_downloader_autodownload_highest_video_res">최고 화질 동영상 자동 다운로드</string>
@@ -133,7 +133,7 @@
     <string name="piko_pref_round_off_numbers_desc">숫자를 천 또는 만 단위로 반올림할 수 있습니다</string>
     <string name="piko_pref_debug_menu">게시물을 위한 디버그 메뉴 활성화하기</string>
     <string name="piko_pref_quick_settings">빠른 설정 버튼 활성화하기</string>
-    <string name="piko_pref_quick_settings_summary">사이드 바에서 빠른 Piko 설정 버튼을 추가할 수 있습니다</string>
+    <string name="piko_pref_quick_settings_summary">사이드 바에서 빠른 Larry 설정 버튼을 추가할 수 있습니다</string>
     <string name="piko_pref_pause_search_suggestion">검색어 추천 일시 중지</string>
     <string name="piko_pref_pause_search_suggestion_desc">검색어 추천은 로컬에 저장되지 않습니다</string>
     <string name="piko_pref_search_suggestion">검색어 추천 숨기기</string>
@@ -251,9 +251,9 @@
     <string name="piko_pref_server_response_logging_file_overwrite_desc">실행 시 기존 응답 로그 데이터를 지웁니다</string>
     <!-- Backup and Restore -->
     <string name="piko_title_backup">백업 &amp; 복원</string>
-    <string name="piko_pref_import_settings">Piko 설정 가져오기</string>
-    <string name="piko_pref_export_settings">Piko 설정 내보내기</string>
-    <string name="piko_pref_reset_settings">Piko 설정 초기화하기</string>
+    <string name="piko_pref_import_settings">Larry 설정 가져오기</string>
+    <string name="piko_pref_export_settings">Larry 설정 내보내기</string>
+    <string name="piko_pref_reset_settings">Larry 설정 초기화하기</string>
     <string name="piko_pref_export_success">성공적으로 내보냈습니다</string>
     <string name="piko_pref_import_success">성공적으로 가져왔습니다</string>
     <string name="piko_pref_export_failed">오류: \'%s\'를 내보낼 수 없습니다</string>
@@ -268,7 +268,7 @@
     <string name="piko_pref_patch_info">패치 정보</string>
     <string name="piko_pref_version_info">버전 정보</string>
     <string name="piko_changelogs_title">변경 사항</string>
-    <string name="piko_debug">Piko 디버그</string>
+    <string name="piko_debug">Larry 디버그</string>
     <string name="piko_pref_patches">패치</string>
     <string name="piko_pref_included">포함된 패치</string>
     <string name="piko_pref_excluded">제외된 패치</string>
@@ -291,7 +291,7 @@
     <string name="piko_array_light_mode">밝은 모드</string>
     <!-- App icon strings -->
     <string name="piko_app_icon_thanks">iOS 앱 아이콘을 제공해 주신 @NeoFreeBird 님께 감사드립니다</string>
-    <string name="piko_app_icon_piko_exclusive">(Piko 전용)</string>
+    <string name="piko_app_icon_piko_exclusive">(Larry 전용)</string>
     <!-- Category -->
     <string name="piko_app_icon_category_legacy">기존</string>
     <string name="piko_app_icon_category_seasonal_event">계절 행사</string>
@@ -400,7 +400,7 @@
 
 자세한 내용은 아래 문서를 참고하세요
 
-https://github.com/crimera/piko/blob/dev/docs /about_login_token_patch.md
+https://github.com/dunkedtoast/larry/blob/main/docs /about_login_token_patch.md
 
 이 기능을 사용하기 전에 반드시 읽어보는 것을 추천합니다. 토큰을 가져오는 방법 등 중요한 정보가 포함되어 있습니다"</string>
     <string name="piko_login_token_select_account">계정 선택:</string>

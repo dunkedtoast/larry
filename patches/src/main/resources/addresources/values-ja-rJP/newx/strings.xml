@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="piko_newx_settings_title">Piko設定</string>
+    <string name="piko_newx_settings_title">Larry設定</string>
     <string name="piko_newx_settings_ok">OK</string>
     <string name="piko_newx_settings_cancel">キャンセル</string>
-    <string name="piko_newx_settings_open_failed">Piko NewX設定を開けませんでした</string>
+    <string name="piko_newx_settings_open_failed">Larry NewX設定を開けませんでした</string>
     <string name="piko_newx_category_timeline_title">タイムライン</string>
     <string name="piko_newx_category_content_title">コンテンツ</string>
     <string name="piko_newx_category_appearance_title">外観</string>
@@ -12,7 +12,7 @@
     <string name="piko_newx_category_navigation_title">ナビゲーション</string>
     <string name="piko_newx_category_advanced_title">詳細設定</string>
     <string name="piko_newx_backup_restore_title">バックアップと復元</string>
-    <string name="piko_newx_backup_restore_summary">PikoのNewX設定を保存または復元します</string>
+    <string name="piko_newx_backup_restore_summary">LarryのNewX設定を保存または復元します</string>
     <string name="piko_newx_disable_timeline_refresh_title">タイムラインの自動更新を無効化</string>
     <string name="piko_newx_disable_timeline_refresh_summary">NewXの起動時や、別のアプリから戻ったときに、タイムラインの表示位置が勝手に変わるのを防ぎます</string>
     <string name="piko_newx_restore_timeline_position_title">タイムラインの位置を復元</string>
@@ -282,8 +282,8 @@
     <string name="piko_newx_profile_tabs_editor_reset_confirm">リセット</string>
     <string name="piko_newx_drawer_title">サイドメニューで非表示にする項目</string>
     <string name="piko_newx_drawer_summary">NewXのサイドメニューで非表示にする項目を選びます</string>
-    <string name="piko_newx_show_piko_settings_in_drawer_title">サイドメニューの下部にPiko設定を表示</string>
-    <string name="piko_newx_show_piko_settings_in_drawer_summary">NewXのサイドメニューの下部にPiko設定へのショートカットを追加します</string>
+    <string name="piko_newx_show_piko_settings_in_drawer_title">サイドメニューの下部にLarry設定を表示</string>
+    <string name="piko_newx_show_piko_settings_in_drawer_summary">NewXのサイドメニューの下部にLarry設定へのショートカットを追加します</string>
     <string name="piko_newx_show_messages_in_drawer_title">サイドメニューにメッセージを表示</string>
     <string name="piko_newx_show_messages_in_drawer_summary">NewXのサイドメニューのプロフィールの下にメッセージへのショートカットを追加します</string>
     <string name="piko_newx_show_grok_in_drawer_title">サイドメニューにGrokを表示</string>
@@ -438,9 +438,9 @@
     <string name="piko_newx_feature_switch_type_string">文字列</string>
     <string name="piko_newx_feature_switch_type_list">リスト</string>
     <string name="piko_newx_backup_title">設定をバックアップ</string>
-    <string name="piko_newx_backup_summary">Piko NewXの設定をJSONファイルに保存します</string>
+    <string name="piko_newx_backup_summary">Larry NewXの設定をJSONファイルに保存します</string>
     <string name="piko_newx_restore_title">設定を復元</string>
-    <string name="piko_newx_restore_summary">JSONファイルからPiko NewXの設定を復元します</string>
+    <string name="piko_newx_restore_summary">JSONファイルからLarry NewXの設定を復元します</string>
     <string name="piko_newx_backup_success">NewXの設定をバックアップしました</string>
     <string name="piko_newx_backup_failed">NewXの設定をバックアップできませんでした</string>
     <string name="piko_newx_restore_failed">NewXの設定を復元できませんでした</string>

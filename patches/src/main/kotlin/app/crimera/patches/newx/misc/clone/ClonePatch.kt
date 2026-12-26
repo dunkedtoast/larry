@@ -46,15 +46,14 @@ val clonePatch = patch(
     name = "NewX: Clone",
     description = "Changes the package name and the app name. "
             + "This allows you to install the patched X alongside the original X or other patched X.",
-    default = false,
 ) {
-    unsupportedOnMount(default = false)
+    unsupportedOnMount()
     compatibleWith(COMPATIBILITY_NEW_X)
     category("NewX patches")
 
     val packageName by stringOption(
         key = "packageName",
-        default = "com.twitter.android.piko",
+        default = "com.twitter.android.larry",
         title = "Package name",
         description = "A new package name for the patched app.",
         required = true,
@@ -64,7 +63,7 @@ val clonePatch = patch(
 
     val appName by stringOption(
         key = "appName",
-        default = "X Piko",
+        default = "Twitter",
         title = "App name",
         description = "A new app name (label). Entering \"X\" will skip changing the app name.",
         required = true,

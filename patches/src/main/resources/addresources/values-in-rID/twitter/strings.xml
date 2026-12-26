@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Settings Search -->
-    <string name="piko_settings_search_hint">Cari pengaturan Piko</string>
+    <string name="piko_settings_search_hint">Cari pengaturan Larry</string>
     <string name="piko_settings_search_clear">Hapus masukan</string>
     <string name="piko_settings_search_no_results">Tidak ada hasil untuk \"%s\"</string>
     <!-- Premium Settings -->
@@ -33,7 +33,7 @@
     <string name="piko_pref_external_downloader_package_not_found">Paket pengunduh eksternal tidak ditemukan</string>
     <!-- Native -->
     <string name="piko_title_native">Fitur bawaan</string>
-    <string name="piko_pref_native_page_desc">Fitur bawaan Piko ini tersedia di menu postingan.</string>
+    <string name="piko_pref_native_page_desc">Fitur bawaan Larry ini tersedia di menu postingan.</string>
     <string name="piko_title_native_downloader">Pengunduh bawaan</string>
     <string name="piko_title_native_downloader_toggle">Aktifkan pengunduh bawaan</string>
     <string name="piko_pref_native_downloader_autodownload_highest_video_res">Unduh video dengan resolusi tertinggi secara otomatis</string>
@@ -251,9 +251,9 @@
     <string name="piko_pref_server_response_logging_file_overwrite_desc">Bersihkan data catatan respons yang ada saat peluncuran</string>
     <!-- Backup and Restore -->
     <string name="piko_title_backup">Cadangkan dan pulihkan</string>
-    <string name="piko_pref_import_settings">Impor pengaturan Piko</string>
-    <string name="piko_pref_export_settings">Ekspor pengaturan Piko</string>
-    <string name="piko_pref_reset_settings">Atur ulang pengaturan Piko</string>
+    <string name="piko_pref_import_settings">Impor pengaturan Larry</string>
+    <string name="piko_pref_export_settings">Ekspor pengaturan Larry</string>
+    <string name="piko_pref_reset_settings">Atur ulang pengaturan Larry</string>
     <string name="piko_pref_export_success">Ekspor berhasil</string>
     <string name="piko_pref_import_success">Impor berhasil</string>
     <string name="piko_pref_export_failed">Kesalahan: Gagal mengekspor %s</string>
@@ -268,7 +268,7 @@
     <string name="piko_pref_patch_info">Informasi tambalan</string>
     <string name="piko_pref_version_info">Informasi versi</string>
     <string name="piko_changelogs_title">Catatan perubahan</string>
-    <string name="piko_debug">Debug Piko</string>
+    <string name="piko_debug">Debug Larry</string>
     <string name="piko_pref_patches">Tambalan</string>
     <string name="piko_pref_included">Disertakan</string>
     <string name="piko_pref_excluded">Dikecualikan</string>
@@ -291,7 +291,7 @@
     <string name="piko_array_light_mode">Mode terang</string>
     <!-- App icon strings -->
     <string name="piko_app_icon_thanks">Terima kasih kepada @NeoFreeBird untuk ikon aplikasi dari iOS</string>
-    <string name="piko_app_icon_piko_exclusive">(Piko eksklusif)</string>
+    <string name="piko_app_icon_piko_exclusive">(Larry eksklusif)</string>
     <!-- Category -->
     <string name="piko_app_icon_category_legacy">Usang</string>
     <string name="piko_app_icon_category_seasonal_event">Acara Musiman</string>
@@ -401,7 +401,7 @@ Jangan pernah membagikannya kepada siapa pun!
 Jika seseorang memiliki token ini, mereka dapat mengakses akun Anda sesuka hati hingga Anda keluar dari sesi tersebut.
 
 Untuk detail selengkapnya, silakan lihat halaman ini.
-https://github.com/crimera/piko/blob/dev/docs/about_login_token_patch.md
+https://github.com/dunkedtoast/larry/blob/main/docs/about_login_token_patch.md
 Disarankan untuk membaca halaman ini sebelum menggunakan fitur ini. Halaman tersebut berisi beberapa informasi penting, seperti cara mengimpor token."</string>
     <string name="piko_login_token_select_account">Pilih akun:</string>
     <string name="piko_login_token_export_copy_to_clipboard">Salin ke papan klip</string>

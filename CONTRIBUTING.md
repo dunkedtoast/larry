@@ -1,9 +1,9 @@
-# Contributing to Piko
+# Contributing to Larry
 
 ## New patches and features
 
 Before working on a new patch or feature for Twitter, NewX or Instagram, check
-[Discussions](https://github.com/crimera/piko/discussions) for an existing thread or start one.
+[Issues](https://github.com/dunkedtoast/larry/issues) for an existing thread or start one.
 Explain the use case and your proposed implementation so maintainers can give feedback.
 The same applies to major changes to existing features.
 
@@ -15,7 +15,7 @@ a simpler implementation or recommend publishing it as a separate patch bundle.
 
 ## Pull requests
 
-- Branch from `dev` and submit your pull request to `dev`.
+- Branch from `main` and submit your pull request to `main`.
 - Leave unrelated changes out of the pull request.
 - Keep the implementation simple and reuse existing code where possible.
 - Review and test your changes. You're responsible for all code you submit, including code

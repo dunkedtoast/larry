@@ -69,7 +69,7 @@ private object AppUpgradeReceiverFingerprint : Fingerprint(
 @Suppress("unused")
 val changeAppIconPatch = patch(
     name = "Change app icon",
-    description = "Adds an option in Piko settings to change the home screen icon.\n" +
+    description = "Adds an option in Larry settings to change the home screen icon.\n" +
         "To use your own image, select it when patching",
     default = true,
 ) {
@@ -101,13 +101,13 @@ val changeAppIconPatch = patch(
         title = "App icon",
         description = "The icon shown on the APK, in Android settings, and initially on your home screen.\n" +
             "Automatic uses your custom image if provided, or the original Instagram icon.\n" +
-            "Only the home screen icon can be changed later in Piko settings",
+            "Only the home screen icon can be changed later in Larry settings",
     ) { it == null || it in icons.values }
 
     val customIcon by imageOption(
         key = "customIcon",
         title = "Custom icon",
-        description = "Select a PNG, JPEG, or WebP image to add to the icon choices in Piko settings",
+        description = "Select a PNG, JPEG, or WebP image to add to the icon choices in Larry settings",
         allowedExtensions = listOf("png", "jpg", "jpeg", "webp"),
     )
 

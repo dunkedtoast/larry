@@ -1094,7 +1094,7 @@ final class BookmarkFoldersScreen {
                     String json = BookmarkFolderStore.shared().exportJson(activity);
                     ClipboardManager clipboard = (ClipboardManager) activity.getSystemService(Context.CLIPBOARD_SERVICE);
                     if (clipboard != null) {
-                        clipboard.setPrimaryClip(ClipData.newPlainText("Piko bookmark folders", json));
+                        clipboard.setPrimaryClip(ClipData.newPlainText("Larry bookmark folders", json));
                     }
                     Utils.showToastShort(BookmarkFolderSheet.str("piko_newx_bookmark_folders_exported"));
                 }

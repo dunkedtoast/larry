@@ -339,16 +339,16 @@
     <string name="piko_navigation_tab_notifications">Bildirimler</string>
     <string name="piko_navigation_tab_create">Oluştur</string>
     <string name="piko_navigation_saved_shortcut_label">Kaydedildi</string>
-    <string name="piko_navigation_settings_lockout_title">Piko ayarları butonu olmadan</string>
-    <string name="piko_navigation_settings_lockout_message">Bu yapılandırma, görünür sekmelerdeki tüm Piko ayarları girişlerini kaldırır. Piko ayarlarını yine de uygulama simgesine uzun basıp \"Piko ayarları\" seçeneğini belirleyerek açabilirsiniz.</string>
+    <string name="piko_navigation_settings_lockout_title">Larry ayarları butonu olmadan</string>
+    <string name="piko_navigation_settings_lockout_message">Bu yapılandırma, görünür sekmelerdeki tüm Larry ayarları girişlerini kaldırır. Larry ayarlarını yine de uygulama simgesine uzun basıp \"Larry ayarları\" seçeneğini belirleyerek açabilirsiniz.</string>
     <!-- Information Section -->
     <string name="piko_category_about">Hakkında</string>
-    <string name="piko_export_pref">Piko ayarlarını dışa aktar</string>
-    <string name="piko_import_pref">Piko ayarlarını içe aktar</string>
-    <string name="piko_reset_pref">Piko ayarlarını sıfırla</string>
-    <string name="piko_reset_pref_confirm">Piko ayarları sıfırlansın mı?</string>
-    <string name="piko_reset_pref_success">Piko ayarları sıfırlandı</string>
-    <string name="piko_reset_pref_failed">Piko ayarları sıfırlanamadı</string>
+    <string name="piko_export_pref">Larry ayarlarını dışa aktar</string>
+    <string name="piko_import_pref">Larry ayarlarını içe aktar</string>
+    <string name="piko_reset_pref">Larry ayarlarını sıfırla</string>
+    <string name="piko_reset_pref_confirm">Larry ayarları sıfırlansın mı?</string>
+    <string name="piko_reset_pref_success">Larry ayarları sıfırlandı</string>
+    <string name="piko_reset_pref_failed">Larry ayarları sıfırlanamadı</string>
     <string name="piko_app_version">Uygulama sürümü: %s</string>
     <string name="piko_patch_version">Yama sürümü: %s</string>
     <string name="piko_patch_info_title">Yama bilgisi</string>
@@ -370,7 +370,7 @@
     <string name="piko_apply">Uygula</string>
     <string name="piko_reset">Sıfırla</string>
     <string name="piko_cancel">İptal</string>
-    <string name="piko_debug">Piko hata ayıklama</string>
+    <string name="piko_debug">Larry hata ayıklama</string>
     <string name="piko_debug_desc">Test için bazı bileşenlere hata ayıklama seçeneği ekler</string>
     <string name="piko_export_experiment_list">Deneysel özellik listelerini dışa aktar</string>
     <string name="piko_export_experiment_mappings">Deneysel özellik eşlemelerini dışa aktar</string>
@@ -393,9 +393,9 @@
     <string name="piko_array_recmd_flag_state_enable">Etkinleştir</string>
     <string name="piko_array_recmd_flag_state_disable">Devre dışı bırak</string>
     <!-- Welcome Message -->
-    <string name="piko_welcome_title">Piko\'ya hoşgeldiniz</string>
-    <string name="piko_welcome_message">Piko deneyiminizi iyileştirmek için lütfen Piko ayarlarına gidin ve tercihlerinizi düzenleyin</string>
-    <string name="piko_goto_piko_settings">Piko ayarlarına git</string>
+    <string name="piko_welcome_title">Larry\'ya hoşgeldiniz</string>
+    <string name="piko_welcome_message">Larry deneyiminizi iyileştirmek için lütfen Larry ayarlarına gidin ve tercihlerinizi düzenleyin</string>
+    <string name="piko_goto_piko_settings">Larry ayarlarına git</string>
     <string name="piko_no_internet">Lütfen internete bağlanın</string>
     <string name="piko_tap_here">Buraya dokunun !!</string>
     <!-- Action Bar Section -->

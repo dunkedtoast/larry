@@ -2,11 +2,11 @@
 
 <!--
 Please read the contribution guidelines before opening a PR:
-https://github.com/crimera/piko/blob/dev/CONTRIBUTING.md
+https://github.com/dunkedtoast/larry/blob/main/CONTRIBUTING.md
 
 New features and major changes to existing features should be discussed
 with maintainers before you start coding:
-https://github.com/crimera/piko/discussions
+https://github.com/dunkedtoast/larry/issues
 
 Bug fixes and small improvements don't need prior discussion.
 -->

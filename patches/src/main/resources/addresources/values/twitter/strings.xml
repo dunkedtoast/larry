@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Settings Search -->
-    <string name="piko_settings_search_hint">Search Piko settings</string>
+    <string name="piko_settings_search_hint">Search Larry settings</string>
     <string name="piko_settings_search_clear">Clear input</string>
     <string name="piko_settings_search_no_results">No results for \"%s\"</string>
 
@@ -36,7 +36,7 @@
 
     <!-- Native -->
     <string name="piko_title_native">Native features</string>
-    <string name="piko_pref_native_page_desc">These Piko native features are available in the post menu.</string>
+    <string name="piko_pref_native_page_desc">These Larry native features are available in the post menu.</string>
     <string name="piko_title_native_downloader">Native downloader</string>
     <string name="piko_title_native_downloader_toggle">Enable native downloader</string>
     <string name="piko_pref_native_downloader_autodownload_highest_video_res">Automatically download highest video resolution</string>
@@ -267,9 +267,9 @@
 
     <!-- Backup and Restore -->
     <string name="piko_title_backup">Backup and restore</string>
-    <string name="piko_pref_import_settings">Import Piko settings</string>
-    <string name="piko_pref_export_settings">Export Piko settings</string>
-    <string name="piko_pref_reset_settings">Reset Piko settings</string>
+    <string name="piko_pref_import_settings">Import Larry settings</string>
+    <string name="piko_pref_export_settings">Export Larry settings</string>
+    <string name="piko_pref_reset_settings">Reset Larry settings</string>
     <string name="piko_pref_export_success">Export successful</string>
     <string name="piko_pref_import_success">Import successful</string>
     <string name="piko_pref_export_failed">Error: Exporting %s failed</string>
@@ -285,7 +285,7 @@
     <string name="piko_pref_patch_info">Patch Information</string>
     <string name="piko_pref_version_info">Version Information</string>
     <string name="piko_changelogs_title">Changelogs</string>
-    <string name="piko_debug">Piko debug</string>
+    <string name="piko_debug">Larry debug</string>
     <string name="piko_pref_patches">Patches</string>
     <string name="piko_pref_included">Included</string>
     <string name="piko_pref_excluded">Excluded</string>
@@ -312,7 +312,7 @@
 
     <!-- App icon strings -->
     <string name="piko_app_icon_thanks">Thanks to @NeoFreeBird for app icons from iOS</string>
-    <string name="piko_app_icon_piko_exclusive">(Piko exclusive)</string>
+    <string name="piko_app_icon_piko_exclusive">(Larry exclusive)</string>
 
     <!-- Category -->
     <string name="piko_app_icon_category_legacy">Legacy</string>
@@ -432,7 +432,7 @@ Never share it with anyone!
 If someone has this token, they can freely access your account until you log out of the session.
 
 For details, please refer to this page.
-https://github.com/crimera/piko/blob/dev/docs/about_login_token_patch.md
+https://github.com/dunkedtoast/larry/blob/main/docs/about_login_token_patch.md
 It's recommended to read this before using this feature. It includes some important information, such as how to import tokens."</string>
     <string name="piko_login_token_select_account">Select an account:</string>
     <string name="piko_login_token_export_copy_to_clipboard">Copy to clipboard</string>

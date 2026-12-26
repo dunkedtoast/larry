@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="piko_newx_settings_title">Piko 設定</string>
+    <string name="piko_newx_settings_title">Larry 設定</string>
     <string name="piko_newx_settings_ok">確定</string>
     <string name="piko_newx_settings_cancel">取消</string>
-    <string name="piko_newx_settings_open_failed">無法開啟 Piko X 設定</string>
+    <string name="piko_newx_settings_open_failed">無法開啟 Larry X 設定</string>
     <string name="piko_newx_category_timeline_title">時間軸</string>
     <string name="piko_newx_category_content_title">內容</string>
     <string name="piko_newx_category_appearance_title">外觀</string>
@@ -12,7 +12,7 @@
     <string name="piko_newx_category_navigation_title">導覽</string>
     <string name="piko_newx_category_advanced_title">進階設定</string>
     <string name="piko_newx_backup_restore_title">備份和還原</string>
-    <string name="piko_newx_backup_restore_summary">儲存或還原你的 Piko X 設定</string>
+    <string name="piko_newx_backup_restore_summary">儲存或還原你的 Larry X 設定</string>
     <string name="piko_newx_disable_timeline_refresh_title">停用時間軸自動重新整理</string>
     <string name="piko_newx_disable_timeline_refresh_summary">防止 X 啟動或回到前景時的時間軸自動跳動</string>
     <string name="piko_newx_restore_timeline_position_title">還原時間軸位置</string>
@@ -282,8 +282,8 @@
     <string name="piko_newx_profile_tabs_editor_reset_confirm">重設</string>
     <string name="piko_newx_drawer_title">要隱藏的側邊選單項目</string>
     <string name="piko_newx_drawer_summary">選擇要從 X 側邊選單中隱藏的項目</string>
-    <string name="piko_newx_show_piko_settings_in_drawer_title">在側邊選單底部顯示 Piko 設定</string>
-    <string name="piko_newx_show_piko_settings_in_drawer_summary">在 X 側邊選單底部新增 Piko 設定捷徑</string>
+    <string name="piko_newx_show_piko_settings_in_drawer_title">在側邊選單底部顯示 Larry 設定</string>
+    <string name="piko_newx_show_piko_settings_in_drawer_summary">在 X 側邊選單底部新增 Larry 設定捷徑</string>
     <string name="piko_newx_show_messages_in_drawer_title">在側邊選單中顯示訊息</string>
     <string name="piko_newx_show_messages_in_drawer_summary">在 X 側邊選單的「個人資料」下方新增「訊息」捷徑</string>
     <string name="piko_newx_show_grok_in_drawer_title">在側邊選單中顯示 Grok</string>
@@ -438,9 +438,9 @@
     <string name="piko_newx_feature_switch_type_string">字串</string>
     <string name="piko_newx_feature_switch_type_list">列表</string>
     <string name="piko_newx_backup_title">備份設定</string>
-    <string name="piko_newx_backup_summary">將你的 Piko X 設定儲存至 JSON 檔案</string>
+    <string name="piko_newx_backup_summary">將你的 Larry X 設定儲存至 JSON 檔案</string>
     <string name="piko_newx_restore_title">還原設定</string>
-    <string name="piko_newx_restore_summary">從 JSON 檔案還原你的 Piko X 設定</string>
+    <string name="piko_newx_restore_summary">從 JSON 檔案還原你的 Larry X 設定</string>
     <string name="piko_newx_backup_success">已備份 X 設定</string>
     <string name="piko_newx_backup_failed">無法備份 X 設定</string>
     <string name="piko_newx_restore_failed">無法還原 X 設定</string>

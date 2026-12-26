@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Settings Search -->
-    <string name="piko_settings_search_hint">Пошук у налаштуваннях Piko</string>
+    <string name="piko_settings_search_hint">Пошук у налаштуваннях Larry</string>
     <string name="piko_settings_search_clear">Очистити поле</string>
     <string name="piko_settings_search_no_results">Немає результатів для \"%s\"</string>
     <!-- Premium Settings -->
@@ -33,7 +33,7 @@
     <string name="piko_pref_external_downloader_package_not_found">Пакет зовнішнього завантажувача не знайдено</string>
     <!-- Native -->
     <string name="piko_title_native">Нативні функції</string>
-    <string name="piko_pref_native_page_desc">Ці нативні функції Piko доступні в меню допису.</string>
+    <string name="piko_pref_native_page_desc">Ці нативні функції Larry доступні в меню допису.</string>
     <string name="piko_title_native_downloader">Вбудований завантажувач</string>
     <string name="piko_title_native_downloader_toggle">Увімкнути вбудований завантажувач</string>
     <string name="piko_pref_native_downloader_autodownload_highest_video_res">Автоматично завантажувати найвищу якість відео</string>
@@ -133,7 +133,7 @@
     <string name="piko_pref_round_off_numbers_desc">Округлювати великі значення до тисяч K та мільйонів M</string>
     <string name="piko_pref_debug_menu">Увімкнути меню налагодження для постів</string>
     <string name="piko_pref_quick_settings">Включити швидкі налаштування</string>
-    <string name="piko_pref_quick_settings_summary">Додає налаштування Piko в бокове меню</string>
+    <string name="piko_pref_quick_settings_summary">Додає налаштування Larry в бокове меню</string>
     <string name="piko_pref_pause_search_suggestion">Призупинити пошукові підказки</string>
     <string name="piko_pref_pause_search_suggestion_desc">Пошукові підказки не зберігатимуться локально</string>
     <string name="piko_pref_search_suggestion">Приховати пошукові підказки</string>
@@ -251,9 +251,9 @@
     <string name="piko_pref_server_response_logging_file_overwrite_desc">Очищати наявні дані журналу відповідей під час запуску</string>
     <!-- Backup and Restore -->
     <string name="piko_title_backup">Імпорт/Експорт налаштувань</string>
-    <string name="piko_pref_import_settings">Імпортувати налаштування Piko</string>
-    <string name="piko_pref_export_settings">Експортувати налаштування Piko</string>
-    <string name="piko_pref_reset_settings">Скинути налаштування Piko</string>
+    <string name="piko_pref_import_settings">Імпортувати налаштування Larry</string>
+    <string name="piko_pref_export_settings">Експортувати налаштування Larry</string>
+    <string name="piko_pref_reset_settings">Скинути налаштування Larry</string>
     <string name="piko_pref_export_success">Експорт успішний</string>
     <string name="piko_pref_import_success">Імпорт успішний</string>
     <string name="piko_pref_export_failed">Збій: помилка експорту %s</string>
@@ -263,12 +263,12 @@
     <string name="piko_pref_export_login_token">Експортувати токен входу</string>
     <string name="piko_pref_import_login_token">Імпортувати токен входу</string>
     <!-- About -->
-    <string name="piko_title_about">Про патчі Piko</string>
+    <string name="piko_title_about">Про патчі Larry</string>
     <string name="piko_pref_app_version">Версія застосунку</string>
     <string name="piko_pref_patch_info">Інформація про патчі</string>
     <string name="piko_pref_version_info">Інформація про версію</string>
     <string name="piko_changelogs_title">Список змін</string>
-    <string name="piko_debug">Налагодження Piko</string>
+    <string name="piko_debug">Налагодження Larry</string>
     <string name="piko_pref_patches">Патчі</string>
     <string name="piko_pref_included">Застосовано</string>
     <string name="piko_pref_excluded">Не застосовано</string>
@@ -291,7 +291,7 @@
     <string name="piko_array_light_mode">Світла тема</string>
     <!-- App icon strings -->
     <string name="piko_app_icon_thanks">Дякуємо @NeoFreeBird за іконки додатків з iOS</string>
-    <string name="piko_app_icon_piko_exclusive">(Ексклюзив Piko)</string>
+    <string name="piko_app_icon_piko_exclusive">(Ексклюзив Larry)</string>
     <!-- Category -->
     <string name="piko_app_icon_category_legacy">Класичні</string>
     <string name="piko_app_icon_category_seasonal_event">Сезонні події</string>
@@ -401,7 +401,7 @@
 Отримавши цей токен, будь-хто зможе вільно користуватися вашим обліковим записом, доки ви не вийдете із сесії.
 
 Детальніше читайте на цій сторінці:
-https://github.com/crimera/piko/blob/dev/docs/about_login_token_patch.md
+https://github.com/dunkedtoast/larry/blob/main/docs/about_login_token_patch.md
 Рекомендуємо ознайомитися перед використанням. Там є важливі інструкції, зокрема щодо імпорту токенів."</string>
     <string name="piko_login_token_select_account">Виберіть обліковий запис:</string>
     <string name="piko_login_token_export_copy_to_clipboard">Копіювати в буфер обміну</string>

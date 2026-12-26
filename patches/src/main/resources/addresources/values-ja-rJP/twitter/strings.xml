@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Settings Search -->
-    <string name="piko_settings_search_hint">Piko設定を検索</string>
+    <string name="piko_settings_search_hint">Larry設定を検索</string>
     <string name="piko_settings_search_clear">入力を削除</string>
     <string name="piko_settings_search_no_results">「%s」の検索結果はありません</string>
     <!-- Premium Settings -->
@@ -33,7 +33,7 @@
     <string name="piko_pref_external_downloader_package_not_found">外部ダウンローダーが見つかりません</string>
     <!-- Native -->
     <string name="piko_title_native">ネイティブ機能</string>
-    <string name="piko_pref_native_page_desc">これらのPikoネイティブ機能は、ポストのメニューから使用できます。</string>
+    <string name="piko_pref_native_page_desc">これらのLarryネイティブ機能は、ポストのメニューから使用できます。</string>
     <string name="piko_title_native_downloader">ネイティブダウンローダー</string>
     <string name="piko_title_native_downloader_toggle">ネイティブダウンローダーを有効化</string>
     <string name="piko_pref_native_downloader_autodownload_highest_video_res">常に最高画質の動画を自動でダウンロード</string>
@@ -133,7 +133,7 @@
     <string name="piko_pref_round_off_numbers_desc">65,536を6.5万のように数字を短く表記します</string>
     <string name="piko_pref_debug_menu">ポストのデバッグメニューを有効化</string>
     <string name="piko_pref_quick_settings">サイドバーに設定ボタン追加</string>
-    <string name="piko_pref_quick_settings_summary">サイドバーからPiko設定を直接開くことができるボタンを追加します</string>
+    <string name="piko_pref_quick_settings_summary">サイドバーからLarry設定を直接開くことができるボタンを追加します</string>
     <string name="piko_pref_pause_search_suggestion">検索候補を一時停止</string>
     <string name="piko_pref_pause_search_suggestion_desc">検索候補はローカルに保存されなくなります</string>
     <string name="piko_pref_search_suggestion">検索候補を削除</string>
@@ -251,9 +251,9 @@
     <string name="piko_pref_server_response_logging_file_overwrite_desc">起動時に既存の応答ログデータを消去します</string>
     <!-- Backup and Restore -->
     <string name="piko_title_backup">バックアップと復元</string>
-    <string name="piko_pref_import_settings">Piko設定をインポート</string>
-    <string name="piko_pref_export_settings">Piko設定をエクスポート</string>
-    <string name="piko_pref_reset_settings">Piko設定をリセット</string>
+    <string name="piko_pref_import_settings">Larry設定をインポート</string>
+    <string name="piko_pref_export_settings">Larry設定をエクスポート</string>
+    <string name="piko_pref_reset_settings">Larry設定をリセット</string>
     <string name="piko_pref_export_success">エクスポートが完了しました</string>
     <string name="piko_pref_import_success">インポートが完了しました</string>
     <string name="piko_pref_export_failed">エラー: %sのエクスポートに失敗しました</string>
@@ -268,7 +268,7 @@
     <string name="piko_pref_patch_info">適用されたパッチに関する情報</string>
     <string name="piko_pref_version_info">バージョン情報</string>
     <string name="piko_changelogs_title">変更履歴</string>
-    <string name="piko_debug">Pikoデバッグ</string>
+    <string name="piko_debug">Larryデバッグ</string>
     <string name="piko_pref_patches">パッチ</string>
     <string name="piko_pref_included">適用済み</string>
     <string name="piko_pref_excluded">除外済み</string>
@@ -291,7 +291,7 @@
     <string name="piko_array_light_mode">ライトモード</string>
     <!-- App icon strings -->
     <string name="piko_app_icon_thanks">iOSのアプリアイコンを提供してくれた@NeoFreeBirdに感謝します</string>
-    <string name="piko_app_icon_piko_exclusive">(Piko限定)</string>
+    <string name="piko_app_icon_piko_exclusive">(Larry限定)</string>
     <!-- Category -->
     <string name="piko_app_icon_category_legacy">従来</string>
     <string name="piko_app_icon_category_seasonal_event">季節のイベント</string>
@@ -401,7 +401,7 @@
 このトークンを他人に知られると、そのセッションからログアウトするまで、あなたのアカウントに自由にアクセスできてしまいます。
 
 詳細については、こちらのページを参照してください。
-https://github.com/crimera/piko/blob/dev/docs/about_login_token_patch.md
+https://github.com/dunkedtoast/larry/blob/main/docs/about_login_token_patch.md
 この機能を使用する前に読むことをおすすめします。トークンのインポート方法など、重要な情報が含まれています。"</string>
     <string name="piko_login_token_select_account">アカウントを選択:</string>
     <string name="piko_login_token_export_copy_to_clipboard">クリップボードにコピー</string>
