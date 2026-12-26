@@ -4,6 +4,7 @@
 - Removed the Instagram and old Twitter patches that came with piko
 - The glass bar moves to the middle on screens without a button beside it
 - Retweet, share and post menu sheets are glass with a live blur, with a switch in Appearance to turn it off
+- A video that ends no longer moves on to the next one. X's own auto-advance switch in the player still works
 - Removed 11 rarely used patches that were off by default, the notification tabs patch, two debugging patches and the test buttons in the settings
 - The original X colors are the default theme, and the Grok button on profiles is hidden by default
 - Clearer texts in the settings
