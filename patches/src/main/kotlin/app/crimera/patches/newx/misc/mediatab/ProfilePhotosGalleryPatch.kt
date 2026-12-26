@@ -16,10 +16,6 @@ import app.crimera.patches.common.parameterDescriptors
 import app.crimera.patches.newx.models.fieldForOutlinedToStringLabel
 import app.crimera.patches.newx.models.replaceBridge
 import app.crimera.patches.newx.settings.Categories
-import app.crimera.patches.newx.settings.Groups
-import app.crimera.patches.settings.customScreen
-import app.crimera.patches.settings.group
-import app.crimera.patches.newx.settings.newXSettings
 import app.crimera.patches.newx.settings.newXToggle
 import app.crimera.patches.settings.settingStrings
 import app.crimera.patches.newx.utils.Constants.COMPATIBILITY_NEW_X
@@ -1604,20 +1600,6 @@ val newXProfilePhotosGalleryPatch =
             order = 105,
             defaultValue = true,
         )
-
-        newXSettings {
-            category(Categories.ADVANCED) {
-                group(Groups.DEBUG_TOOLS) {
-                    customScreen(
-                        id = "newx.advanced.debug_tools.gallery_cache_stats",
-                        strings = settingStrings("piko_newx_gallery_cache_stats_title", summary = "piko_newx_gallery_cache_stats_summary"),
-                        order = 175,
-                        fragmentClassDescriptor =
-                            "Lapp/morphe/extension/newx/misc/GalleryCacheStatsFragment;",
-                    )
-                }
-            }
-        }
 
         execute {
             // One shared snapshot for the pre-mutation resolvers below; the item-click

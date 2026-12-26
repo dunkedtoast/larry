@@ -142,13 +142,4 @@ internal object Groups {
             iconResourceName = "ic_vector_globe_stroke",
             order = 350,
         )
-
-    val DEBUG_TOOLS =
-        SettingsGroupMetadata(
-            id = "newx.advanced.debug_tools",
-            titleResourceName = "piko_newx_group_debug_tools_title",
-            summaryResourceName = "piko_newx_group_debug_tools_summary",
-            iconResourceName = "ic_vector_bug_stroke",
-            order = 300,
-        )
 }
