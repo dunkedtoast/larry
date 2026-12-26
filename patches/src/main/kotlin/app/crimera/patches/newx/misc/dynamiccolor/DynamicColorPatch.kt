@@ -236,7 +236,7 @@ val dynamicColorPatch =
                         id = "newx.theme.dark_style",
                         strings = settingStrings("piko_newx_theme_title", summary = "piko_newx_theme_summary"),
                         order = 100,
-                        defaultValue = THEME_CONTRAST,
+                        defaultValue = THEME_DEFAULT,
                         rebootApp = true,
                         options =
                             listOf(

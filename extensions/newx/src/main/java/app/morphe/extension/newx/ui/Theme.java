@@ -71,7 +71,7 @@ public final class Theme {
     static String themeStyle() {
         return resolveThemeStyle(
                 SettingsRegistry.isRegistered(THEME_SETTING),
-                SettingsRegistry.getStringOrDefault(THEME_SETTING, THEME_CONTRAST)
+                SettingsRegistry.getStringOrDefault(THEME_SETTING, THEME_DEFAULT)
         );
     }
 

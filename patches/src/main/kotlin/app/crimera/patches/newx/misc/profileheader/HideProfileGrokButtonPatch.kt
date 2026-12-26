@@ -40,7 +40,7 @@ val newXHideProfileGrokButtonPatch =
                 category = Categories.POST_ACTIONS_MEDIA,
                 strings = settingStrings("piko_newx_hide_profile_grok_button_title", summary = "piko_newx_hide_profile_grok_button_summary"),
                 order = 165,
-                defaultValue = false,
+                defaultValue = true,
             )
 
         execute {

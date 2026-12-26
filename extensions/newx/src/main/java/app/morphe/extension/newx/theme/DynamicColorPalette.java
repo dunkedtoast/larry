@@ -126,7 +126,7 @@ public final class DynamicColorPalette {
 
     static String themeStyle() {
         return normalizeThemeStyle(
-                SettingsRegistry.getStringOrDefault(THEME_SETTING, THEME_CONTRAST)
+                SettingsRegistry.getStringOrDefault(THEME_SETTING, THEME_DEFAULT)
         );
     }
 
