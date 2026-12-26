@@ -39,7 +39,7 @@ import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 val customizeNewXInlineActionsPatch =
     patch(
         name = "NewX: Customize inline actions",
-        description = "Lets you hide selected actions from NewX post action bars.",
+        description = "Hides the dislike button from NewX post action bars, and lets you hide other actions.",
     ) {
         unsupportedOnMount()
         compatibleWith(COMPATIBILITY_NEW_X)
@@ -53,7 +53,7 @@ val customizeNewXInlineActionsPatch =
                         id = "newx.content.hidden_inline_actions",
                         strings = settingStrings("piko_newx_inline_actions_title", summary = "piko_newx_inline_actions_summary"),
                         order = 100,
-                        defaultValue = emptySet(),
+                        defaultValue = setOf("Dislike"),
                         options =
                             listOf(
                                 choice("Reply", "piko_newx_inline_action_reply"),
