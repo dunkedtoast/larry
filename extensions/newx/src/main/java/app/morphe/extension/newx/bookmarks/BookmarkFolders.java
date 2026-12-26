@@ -589,7 +589,7 @@ public final class BookmarkFolders {
     }
 
     private static boolean isShowInDrawerEnabled() {
-        return isToggleEnabled(SETTING_SHOW_IN_DRAWER, true);
+        return isToggleEnabled(SETTING_SHOW_IN_DRAWER, false);
     }
 
     private static boolean isToggleEnabled(String key, boolean defaultValue) {

@@ -74,6 +74,25 @@ import app.morphe.patcher.patch.resourceXml
 
 private const val DRAWER_RESOURCE_ITEM_ID_PREFIX = "RESOURCE_NAME_"
 private const val DRAWER_RESOURCE_TYPE = "string"
+
+/** Titles of the items hidden until the user shows them in the drawer editor. */
+private val HIDDEN_BY_DEFAULT =
+    setOf(
+        // Premium, under each of its names.
+        "settings_subscription_title",
+        "settings_subscription_premium_plus_title",
+        "drawer_subscription_title",
+        "drawer_calls_title",
+        "creator_studio_drawer_menu_title",
+        "help_center",
+        // One Grok bot item that X shows under different names.
+        "drawer_grok_bot_automate_work",
+        "drawer_grok_bot_try_ai_teammate",
+        "drawer_grok_bot_try_grok_bot",
+        "drawer_grok_bot_hire_a_bot",
+        "drawer_grok_bot_create_a_bot",
+    )
+
 /** Skip target of the replaced `DrawerTabOpener` shortcut bodies: the component was never captured. */
 private const val DRAWER_TAB_DONE_LABEL = "piko_drawer_tab_done"
 private const val COMPOSER_DESCRIPTOR = "Landroidx/compose/runtime/Composer;"
@@ -364,10 +383,11 @@ private fun injectDynamicDrawerOptions(
     }
     SettingsRegistrationState.inject {
         resourceIds.distinct().forEach { resourceId ->
+            val hiddenByDefault = DrawerResourceNames.requireName(resourceId) in HIDDEN_BY_DEFAULT
             constString(0, hiddenItems.id)
             constString(1, resourceDrawerOptionId(resourceId))
             constInt(2, resourceId)
-            constInt(3, 0)
+            constInt(3, if (hiddenByDefault) 1 else 0)
             invokeStatic(
                 methodReference(SETTINGS_REGISTER_CHOICE_OPTION_RESOURCE_DESCRIPTOR),
                 0,
@@ -808,7 +828,7 @@ val customizeNewXDrawerPatch =
             category = Categories.NAVIGATION,
             strings = settingStrings("piko_newx_show_piko_settings_in_drawer_title", summary = "piko_newx_show_piko_settings_in_drawer_summary"),
             order = 100,
-            defaultValue = true,
+            defaultValue = false,
             visible = false,
         )
 

@@ -84,12 +84,12 @@ public final class DrawerTabOpener {
 
     /**
      * Item-model drawers emit the Piko settings row from a dense shared row call, so the toggle is
-     * read here and a disabled row is skipped on the null title. Defaults to shown, matching the
-     * registered setting.
+     * read here and a disabled row is skipped on the null title. Defaults to hidden, matching the
+     * registered setting; the settings screen always has its own row.
      */
     @Nullable
     public static String getPikoSettingsTitle() {
-        if (!isToggleEnabled("newx.navigation.show_piko_settings_in_drawer", true)) return null;
+        if (!isShortcutEnabled("newx.navigation.show_piko_settings_in_drawer")) return null;
         return ComposeSettingsHook.getSettingsTitle();
     }
 

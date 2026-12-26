@@ -200,7 +200,7 @@ val newXBookmarkFoldersPatch =
                         id = "newx.bookmarks.show_in_drawer",
                         strings = settingStrings("piko_newx_bookmark_folders_show_in_drawer_title", summary = "piko_newx_bookmark_folders_show_in_drawer_summary"),
                         order = 250,
-                        defaultValue = true,
+                        defaultValue = false,
                     )
                     action(
                         id = "newx.bookmarks.open_folders",

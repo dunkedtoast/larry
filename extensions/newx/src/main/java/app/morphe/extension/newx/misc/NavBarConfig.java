@@ -27,10 +27,12 @@ public final class NavBarConfig {
     private static final String ORDER_KEY = "newx.navigation.items.order";
     private static final String HIDDEN_KEY = "newx.navigation.items.hidden";
     private static final String REPLACEMENT_KEY = "newx.navigation.items.replacement";
+    /** Grok can be shown again in the navigation bar editor. */
+    private static final String HIDDEN_BY_DEFAULT = "GROK";
     private static final String DESTINATION_FIELD = "d";
 
     private final StringSetting order = new StringSetting(ORDER_KEY, "");
-    private final StringSetting hidden = new StringSetting(HIDDEN_KEY, "");
+    private final StringSetting hidden = new StringSetting(HIDDEN_KEY, HIDDEN_BY_DEFAULT);
     private final StringSetting replacement = new StringSetting(REPLACEMENT_KEY, "");
 
     private NavBarConfig() {

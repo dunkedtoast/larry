@@ -152,7 +152,7 @@ val newXDisableVideoScrollingPatch =
                 category = Categories.TIMELINE,
                 strings = settingStrings("piko_newx_disable_video_scrolling_title", summary = "piko_newx_disable_video_scrolling_summary"),
                 order = 101,
-                defaultValue = false,
+                defaultValue = true,
             )
 
         execute {
