@@ -13,14 +13,14 @@ A calmer X app for Android, with the old Twitter look.
 - No ads
 - No Grok in the bottom bar or on posts
 - Glass bottom bar that never collapses, with the new post button beside it
-- Glass retweet, share and post menu sheets (from 1.1.0)
-- Smaller header with the Twitter bird
-- Swiping up on a video no longer jumps to the next one
+- Glass retweet, share and post menu sheets
+- Smaller header with the Twitter bird, which lights up while the timeline refreshes
+- Videos stay put: swiping up or reaching the end no longer jumps to the next one
 - Download button on opened posts with media
 - Short sidebar without Premium, Calls, Creator Studio and bots
 - Likes and Bookmarks instead of History
 - Twitter name, icon and opening screen
-- From 1.1.0: about 13 MB smaller, without the identity check files. The optional "Remove languages" patch saves about 26 MB more
+- About 13 MB smaller than X, without the identity check files. The optional "Remove languages" patch saves about 26 MB more
 
 Optional, in **Settings and privacy > Larry Settings**:
 
@@ -43,7 +43,6 @@ It installs beside the official app.
 ## Good to know
 
 - Google login does not work. Use a username and password.
-- Push notifications have not been tested.
 - X does not allow modified apps, so use it at your own risk.
 
 ## Credits
