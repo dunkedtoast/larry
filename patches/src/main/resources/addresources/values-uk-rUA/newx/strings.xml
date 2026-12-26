@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">Перевірка внутрішніх даних NewX із меню дописів</string>
     <string name="piko_newx_logging_title">Увімкнути журналювання</string>
     <string name="piko_newx_logging_summary">Записує діагностичні повідомлення NewX до журналу додатка</string>
-    <string name="piko_newx_server_logging_title">Перехоплювати помилки сервера</string>
-    <string name="piko_newx_server_logging_summary">Зберігає оброблені помилки сервера NewX у пам\'яті до моменту їх експорту</string>
-    <string name="piko_newx_save_server_logs_title">Зберегти журнали сервера</string>
-    <string name="piko_newx_save_server_logs_summary">Експортує перехоплені помилки сервера до Download/piko-server-logs.txt</string>
     <string name="piko_newx_crash_app_title">Викликати збій додатка</string>
     <string name="piko_newx_crash_app_summary">Негайно викликає збій додатка для перевірки журналювання збоїв</string>
     <string name="piko_newx_crash_post_option_title">Пункт збою в меню допису</string>
     <string name="piko_newx_crash_post_option_summary">Додає параметр виклику збою до меню дописів у стрічці</string>
-    <string name="piko_newx_server_logs_saved">Журнали сервера збережено до Download/piko-server-logs.txt</string>
-    <string name="piko_newx_server_logs_save_failed">Не вдалося зберегти журнали сервера NewX</string>
     <string name="piko_newx_reply_sort_relevance">Актуальні відповіді</string>
     <string name="piko_newx_reply_sort_recency">Нещодавні відповіді</string>
     <string name="piko_newx_reply_sort_likes">Найпопулярніші відповіді</string>
@@ -154,8 +148,6 @@
     <string name="piko_newx_dynamic_color_like_summary">Використовує динамічний акцентний колір для вподобаних дописів. Попередження: це вимикає Lottie-анімацію серця.</string>
     <string name="piko_newx_disable_blur_title">Вимкнути розмиття Compose</string>
     <string name="piko_newx_disable_blur_summary">Прибирає розмиття з інтерфейсу NewX Compose, зберігаючи налаштований відтінок фону та ефекти затемнення</string>
-    <string name="piko_newx_browse_tweet_object_title">Переглянути об\'єкт твіта</string>
-    <string name="piko_newx_browse_tweet_object_summary">Додає параметр налагодження для перегляду об\'єкта твіта в меню дописів</string>
     <string name="piko_newx_group_inline_download_title">Вбудоване завантаження</string>
     <string name="piko_newx_group_inline_download_summary">Налаштування вбудованого вікна вибору завантаження медіа</string>
     <string name="piko_newx_inline_download_button_title">Показувати вбудовану кнопку завантаження</string>

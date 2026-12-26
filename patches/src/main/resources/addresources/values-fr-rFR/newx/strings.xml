@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">Inspecte les données internes de NewX depuis les menus des publications</string>
     <string name="piko_newx_logging_title">Activer la journalisation</string>
     <string name="piko_newx_logging_summary">Écrit des messages de diagnostic de NewX dans le journal de l\'application</string>
-    <string name="piko_newx_server_logging_title">Capturer les erreurs du serveur</string>
-    <string name="piko_newx_server_logging_summary">Conserve en mémoire les erreurs du serveur NewX analysées jusqu\'à leur exportation</string>
-    <string name="piko_newx_save_server_logs_title">Enregistrer les journaux du serveur</string>
-    <string name="piko_newx_save_server_logs_summary">Exporte les erreurs du serveur capturées vers Download/piko-server-logs.txt</string>
     <string name="piko_newx_crash_app_title">Faire planter l\'application</string>
     <string name="piko_newx_crash_app_summary">Fait planter immédiatement l\'application pour tester la journalisation des plantages</string>
     <string name="piko_newx_crash_post_option_title">Élément de menu de publication pour planter</string>
     <string name="piko_newx_crash_post_option_summary">Ajoute une option de plantage aux menus des publications du fil d\'actualité</string>
-    <string name="piko_newx_server_logs_saved">Journaux du serveur enregistrés dans Download/piko-server-logs.txt</string>
-    <string name="piko_newx_server_logs_save_failed">Impossible d\'enregistrer les journaux du serveur NewX</string>
     <string name="piko_newx_reply_sort_relevance">Réponses pertinentes</string>
     <string name="piko_newx_reply_sort_recency">Réponses récentes</string>
     <string name="piko_newx_reply_sort_likes">Réponses les plus aimées</string>
@@ -154,8 +148,6 @@
     <string name="piko_newx_dynamic_color_like_summary">Utilise l\'accent dynamique pour les publications aimées. Attention : cela désactive l\'animation Lottie du cœur.</string>
     <string name="piko_newx_disable_blur_title">Désactiver le flou de Compose</string>
     <string name="piko_newx_disable_blur_summary">Supprime le flou de l\'interface Compose de NewX tout en conservant la teinte d\'arrière-plan et les effets de voile configurés</string>
-    <string name="piko_newx_browse_tweet_object_title">Parcourir l\'objet tweet</string>
-    <string name="piko_newx_browse_tweet_object_summary">Ajoute une option de débogage pour inspecter l\'objet tweet dans les menus des publications</string>
     <string name="piko_newx_group_inline_download_title">Téléchargement intégré</string>
     <string name="piko_newx_group_inline_download_summary">Personnalisez le sélecteur de téléchargement de médias intégré</string>
     <string name="piko_newx_inline_download_button_title">Afficher le bouton de téléchargement intégré</string>

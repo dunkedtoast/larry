@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">게시물 메뉴에서 내부 NewX 데이터를 검사합니다</string>
     <string name="piko_newx_logging_title">로깅 활성화</string>
     <string name="piko_newx_logging_summary">NewX 진단 메시지를 앱 로그에 기록합니다</string>
-    <string name="piko_newx_server_logging_title">서버 에러 캡쳐</string>
-    <string name="piko_newx_server_logging_summary">NewX 서버 오류를 내보내기 전까지 메모리에 저장합니다</string>
-    <string name="piko_newx_save_server_logs_title">서버 로그 저장</string>
-    <string name="piko_newx_save_server_logs_summary">캡처된 서버 오류를 Download/piko-server-logs.txt로 내보냅니다</string>
     <string name="piko_newx_crash_app_title">앱 충돌</string>
     <string name="piko_newx_crash_app_summary">충돌 로깅 테스트를 위해 앱을 즉시 충돌시킵니다</string>
     <string name="piko_newx_crash_post_option_title">게시물 메뉴 충돌 항목</string>
     <string name="piko_newx_crash_post_option_summary">타임라인 게시물 메뉴에 충돌 옵션을 추가합니다</string>
-    <string name="piko_newx_server_logs_saved">서버 로그를 Download/piko-server-logs.txt에 저장하였습니다</string>
-    <string name="piko_newx_server_logs_save_failed">NewX 서버 로그를 저장할 수 없습니다</string>
     <string name="piko_newx_reply_sort_relevance">관련 답글</string>
     <string name="piko_newx_reply_sort_recency">최근 답글</string>
     <string name="piko_newx_reply_sort_likes">가장 많은 좋아요를 받은 답변</string>
@@ -154,8 +148,6 @@
     <string name="piko_newx_dynamic_color_like_summary">좋아요 표시한 게시물에 동적 강조 색상을 사용합니다. 경고: 하트 로티 애니메이션이 비활성화됩니다</string>
     <string name="piko_newx_disable_blur_title">작성 흐림 효과 비활성화</string>
     <string name="piko_newx_disable_blur_summary">구성된 배경 색조 및 스크림 효과를 유지하면서 NewX Compose UI에서 흐림 효과를 제거합니다</string>
-    <string name="piko_newx_browse_tweet_object_title">트윗 객체 보기</string>
-    <string name="piko_newx_browse_tweet_object_summary">게시물 메뉴에서 트윗 객체를 검사하는 디버그 옵션을 추가합니다</string>
     <string name="piko_newx_group_inline_download_title">인라인 다운로드</string>
     <string name="piko_newx_group_inline_download_summary">인라인 미디어 다운로드 선택기를 사용자 정의합니다</string>
     <string name="piko_newx_inline_download_button_title">인라인 다운로드 버튼 표시</string>

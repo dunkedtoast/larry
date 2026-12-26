@@ -88,16 +88,10 @@
     <string name="piko_newx_group_debug_tools_summary">Inspect internal NewX data from post menus</string>
     <string name="piko_newx_logging_title">Enable logging</string>
     <string name="piko_newx_logging_summary">Writes diagnostic NewX messages to the app log</string>
-    <string name="piko_newx_server_logging_title">Capture server errors</string>
-    <string name="piko_newx_server_logging_summary">Keeps parsed NewX server errors in memory until they are exported</string>
-    <string name="piko_newx_save_server_logs_title">Save server logs</string>
-    <string name="piko_newx_save_server_logs_summary">Exports captured server errors to Download/piko-server-logs.txt</string>
     <string name="piko_newx_crash_app_title">Crash app</string>
     <string name="piko_newx_crash_app_summary">Immediately crashes the app to test crash logging</string>
     <string name="piko_newx_crash_post_option_title">Crash post menu item</string>
     <string name="piko_newx_crash_post_option_summary">Adds a crash option to timeline post menus</string>
-    <string name="piko_newx_server_logs_saved">Server logs saved to Download/piko-server-logs.txt</string>
-    <string name="piko_newx_server_logs_save_failed">Could not save NewX server logs</string>
     <string name="piko_newx_reply_sort_relevance">Relevant replies</string>
     <string name="piko_newx_reply_sort_recency">Recent replies</string>
     <string name="piko_newx_reply_sort_likes">Most liked replies</string>
@@ -167,8 +161,6 @@
     <string name="piko_newx_disable_blur_title">Disable Compose blur</string>
     <string name="piko_newx_disable_blur_summary">Removes blur from NewX Compose UI while keeping configured background tint and scrim effects</string>
 
-    <string name="piko_newx_browse_tweet_object_title">Browse tweet object</string>
-    <string name="piko_newx_browse_tweet_object_summary">Adds a debug option to inspect the tweet object in post menus</string>
 
     <string name="piko_newx_group_inline_download_title">Inline download</string>
     <string name="piko_newx_group_inline_download_summary">Customize the inline media download picker</string>
@@ -618,11 +610,6 @@
     <string name="piko_newx_daily_limit_reached_message">You have reached your daily limit for X.</string>
     <string name="piko_newx_daily_limit_close">Close X</string>
     <string name="piko_newx_daily_limit_more">5 more minutes</string>
-    <string name="piko_newx_notification_tabs_title">Hide notification tabs</string>
-    <string name="piko_newx_notification_tabs_summary">Choose tabs to hide on the notifications screen. Restart X to apply.</string>
-    <string name="piko_newx_notification_tabs_priority">Priority</string>
-    <string name="piko_newx_notification_tabs_mentions">Mentions</string>
-    <string name="piko_newx_notification_tabs_verified">Verified</string>
     <string name="piko_newx_glass_navigation_bar_title">Glass navigation bar</string>
     <string name="piko_newx_glass_navigation_bar_summary">Uses the liquid-glass bottom navigation bar. Restart X to apply.</string>
     <string name="piko_newx_glass_navigation_bar_keep_expanded_title">Keep glass bar expanded</string>

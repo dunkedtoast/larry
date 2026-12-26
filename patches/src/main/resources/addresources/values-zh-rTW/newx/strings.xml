@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">從貼文選單檢視 X 內部資料</string>
     <string name="piko_newx_logging_title">啟用記錄</string>
     <string name="piko_newx_logging_summary">將 X 診斷訊息寫入應用程式記錄</string>
-    <string name="piko_newx_server_logging_title">擷取伺服器錯誤</string>
-    <string name="piko_newx_server_logging_summary">將解析後的 X 伺服器錯誤保留在記憶體中，直到匯出為止</string>
-    <string name="piko_newx_save_server_logs_title">儲存伺服器記錄</string>
-    <string name="piko_newx_save_server_logs_summary">將擷取的伺服器錯誤匯出至 Download/piko-server-logs.txt</string>
     <string name="piko_newx_crash_app_title">讓應用程式當機</string>
     <string name="piko_newx_crash_app_summary">立即讓應用程式當機，以測試當機記錄</string>
     <string name="piko_newx_crash_post_option_title">貼文選單當機選項</string>
     <string name="piko_newx_crash_post_option_summary">在時間軸貼文選單中新增當機選項</string>
-    <string name="piko_newx_server_logs_saved">伺服器記錄已儲存至 Download/piko-server-logs.txt</string>
-    <string name="piko_newx_server_logs_save_failed">無法儲存 X 伺服器記錄</string>
     <string name="piko_newx_reply_sort_relevance">最相關的回覆</string>
     <string name="piko_newx_reply_sort_recency">最近期的回覆</string>
     <string name="piko_newx_reply_sort_likes">最多人喜歡的回覆</string>
@@ -154,8 +148,6 @@
     <string name="piko_newx_dynamic_color_like_summary">對已喜歡的貼文使用動態強調色。警告：這會停用愛心的 Lottie 動畫。</string>
     <string name="piko_newx_disable_blur_title">停用 Compose 模糊效果</string>
     <string name="piko_newx_disable_blur_summary">移除 X Compose 介面的模糊效果，同時保留已設定的背景色調與遮罩效果</string>
-    <string name="piko_newx_browse_tweet_object_title">瀏覽推文物件</string>
-    <string name="piko_newx_browse_tweet_object_summary">在貼文選單中新增除錯選項，以檢視推文物件</string>
     <string name="piko_newx_group_inline_download_title">內嵌下載</string>
     <string name="piko_newx_group_inline_download_summary">自訂內嵌媒體下載選擇器</string>
     <string name="piko_newx_inline_download_button_title">顯示內嵌下載按鈕</string>

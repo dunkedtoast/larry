@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">通过帖子菜单查看 NewX 内部数据</string>
     <string name="piko_newx_logging_title">启用日志记录</string>
     <string name="piko_newx_logging_summary">将 NewX 诊断信息写入应用日志</string>
-    <string name="piko_newx_server_logging_title">记录服务器错误</string>
-    <string name="piko_newx_server_logging_summary">将解析后的 NewX 服务器错误保留在内存中，直到导出</string>
-    <string name="piko_newx_save_server_logs_title">保存服务器日志</string>
-    <string name="piko_newx_save_server_logs_summary">将记录的服务器错误导出到 Download/piko-server-logs.txt</string>
     <string name="piko_newx_crash_app_title">触发应用崩溃</string>
     <string name="piko_newx_crash_app_summary">立即触发应用崩溃，用于测试崩溃日志记录</string>
     <string name="piko_newx_crash_post_option_title">帖子菜单中的崩溃选项</string>
     <string name="piko_newx_crash_post_option_summary">在时间线的帖子菜单中加入可触发应用崩溃的选项</string>
-    <string name="piko_newx_server_logs_saved">服务器日志已保存到 Download/piko-server-logs.txt</string>
-    <string name="piko_newx_server_logs_save_failed">保存 NewX 服务器日志失败</string>
     <string name="piko_newx_reply_sort_relevance">最相关</string>
     <string name="piko_newx_reply_sort_recency">最新</string>
     <string name="piko_newx_reply_sort_likes">点赞最多</string>
@@ -164,8 +158,6 @@
     <string name="piko_newx_dynamic_color_like_summary">点赞后，爱心图标使用动态强调色。此设置会停用爱心的 Lottie 动画。</string>
     <string name="piko_newx_disable_blur_title">关闭 Compose 模糊效果</string>
     <string name="piko_newx_disable_blur_summary">关闭 NewX 的 Compose 界面模糊效果，保留已设置的背景色调和遮罩</string>
-    <string name="piko_newx_browse_tweet_object_title">查看帖子对象</string>
-    <string name="piko_newx_browse_tweet_object_summary">在帖子菜单中加入调试选项，用于查看帖子对象</string>
     <string name="piko_newx_group_inline_download_title">帖子内下载</string>
     <string name="piko_newx_group_inline_download_summary">设置下载时的媒体选择器</string>
     <string name="piko_newx_inline_download_button_title">显示帖子下方的下载按钮</string>

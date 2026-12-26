@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">Revisa los datos internos de NewX desde los menús de publicaciones</string>
     <string name="piko_newx_logging_title">Habilitar el registro</string>
     <string name="piko_newx_logging_summary">Escribe mensajes de diagnóstico de NewX en el registro de la aplicación</string>
-    <string name="piko_newx_server_logging_title">Capturar errores del servidor</string>
-    <string name="piko_newx_server_logging_summary">Mantiene en memoria los errores del servidor NewX analizados hasta que se exportan</string>
-    <string name="piko_newx_save_server_logs_title">Guardar los registros del servidor</string>
-    <string name="piko_newx_save_server_logs_summary">Las exportaciones registraron errores del servidor en el archivo Download/piko-server-logs.txt</string>
     <string name="piko_newx_crash_app_title">Crasheo de aplicación</string>
     <string name="piko_newx_crash_app_summary">Provoca que la aplicación se cierre de inmediato para probar el registro de fallos</string>
     <string name="piko_newx_crash_post_option_title">Elemento de menú «Crash post»</string>
     <string name="piko_newx_crash_post_option_summary">Agrega una opción de cierre forzado a los menús de las publicaciones de la línea de tiempo</string>
-    <string name="piko_newx_server_logs_saved">Los registros del servidor se guardan en Descargas/piko-server-logs.txt</string>
-    <string name="piko_newx_server_logs_save_failed">No se pudieron guardar los registros del servidor NewX</string>
     <string name="piko_newx_reply_sort_relevance">Respuestas relevantes</string>
     <string name="piko_newx_reply_sort_recency">Respuestas recientes</string>
     <string name="piko_newx_reply_sort_likes">Respuestas con más «Me gusta»</string>
@@ -154,8 +148,6 @@
     <string name="piko_newx_dynamic_color_like_summary">Utiliza el acento dinámico para las publicaciones a las que les han dado “Me gusta”. Advertencia: esto desactiva la animación Lottie del corazón.</string>
     <string name="piko_newx_disable_blur_title">Desactivar el efecto de desenfoque al redactar</string>
     <string name="piko_newx_disable_blur_summary">Elimina el efecto de desenfoque de la interfaz de usuario de NewX Compose sin alterar el tono de fondo ni los efectos de difuminado configurados</string>
-    <string name="piko_newx_browse_tweet_object_title">Explorar el objeto «tweet»</string>
-    <string name="piko_newx_browse_tweet_object_summary">Agrega una opción de depuración para revisar el objeto del tuit en los menús de publicación</string>
     <string name="piko_newx_group_inline_download_title">Descarga directa</string>
     <string name="piko_newx_group_inline_download_summary">Personalizar el selector de descarga de archivos multimedia en línea</string>
     <string name="piko_newx_inline_download_button_title">Mostrar botón de descarga en la misma página</string>

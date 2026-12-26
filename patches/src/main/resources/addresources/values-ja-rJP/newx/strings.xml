@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">ポストのメニューからNewXの内部データを確認できます</string>
     <string name="piko_newx_logging_title">ログの記録を有効化</string>
     <string name="piko_newx_logging_summary">NewXの診断メッセージをアプリのログに記録します</string>
-    <string name="piko_newx_server_logging_title">サーバーエラーを記録</string>
-    <string name="piko_newx_server_logging_summary">解析したNewXのサーバーエラーを書き出すまでメモリに保持します</string>
-    <string name="piko_newx_save_server_logs_title">サーバーログを保存</string>
-    <string name="piko_newx_save_server_logs_summary">記録したサーバーエラーをDownload/piko-server-logs.txtに書き出します</string>
     <string name="piko_newx_crash_app_title">アプリを強制終了</string>
     <string name="piko_newx_crash_app_summary">クラッシュログをテストするため、アプリを直ちに強制終了します</string>
     <string name="piko_newx_crash_post_option_title">ポストのメニューに強制終了を追加</string>
     <string name="piko_newx_crash_post_option_summary">タイムラインのポストのメニューに、アプリを強制終了する項目を追加します</string>
-    <string name="piko_newx_server_logs_saved">サーバーログをDownload/piko-server-logs.txtに保存しました</string>
-    <string name="piko_newx_server_logs_save_failed">NewXのサーバーログを保存できませんでした</string>
     <string name="piko_newx_reply_sort_relevance">関連性の高い返信</string>
     <string name="piko_newx_reply_sort_recency">新しい返信</string>
     <string name="piko_newx_reply_sort_likes">いいねが多い返信</string>
@@ -154,8 +148,6 @@
     <string name="piko_newx_dynamic_color_like_summary">いいねしたポストのハートに、テーマに応じて変わるアクセントカラーを使います。有効にすると、ハートのLottieアニメーションは無効になります。</string>
     <string name="piko_newx_disable_blur_title">Composeのぼかしを無効化</string>
     <string name="piko_newx_disable_blur_summary">NewXのCompose画面のぼかしを取り除きます。背景色と背景に重ねる半透明の効果は設定どおりに表示します</string>
-    <string name="piko_newx_browse_tweet_object_title">ツイートオブジェクトを閲覧</string>
-    <string name="piko_newx_browse_tweet_object_summary">ポストのメニューに、ツイートオブジェクトを確認するためのデバッグ項目を追加します</string>
     <string name="piko_newx_group_inline_download_title">インラインダウンロード</string>
     <string name="piko_newx_group_inline_download_summary">ポスト内のメディアをダウンロードする際の選択画面を設定します</string>
     <string name="piko_newx_inline_download_button_title">インラインダウンロードボタンを表示</string>

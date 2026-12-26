@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">فحص بيانات X الداخلية من قوائم المنشور</string>
     <string name="piko_newx_logging_title">تفعيل Logging</string>
     <string name="piko_newx_logging_summary">يكتب رسائل تشخيصية من X إلى سجل التطبيق</string>
-    <string name="piko_newx_server_logging_title">التقاط أخطاء الخادم</string>
-    <string name="piko_newx_server_logging_summary">يحتفظ بأخطاء خادم X المُحلّلة في الذاكرة حتى يتم تصديرها</string>
-    <string name="piko_newx_save_server_logs_title">حفظ سجلات الخادم</string>
-    <string name="piko_newx_save_server_logs_summary">يصدر أخطاء الخادم المُلتقطة إلى Download/piko-server-logs.txt</string>
     <string name="piko_newx_crash_app_title">تعطيل التطبيق (Crash)</string>
     <string name="piko_newx_crash_app_summary">يُعطّل التطبيق فورًا لاختبار تسجيل الأعطال</string>
     <string name="piko_newx_crash_post_option_title">عنصر تعطيل في قائمة المنشور</string>
     <string name="piko_newx_crash_post_option_summary">يُضيف خيار تعطيل التطبيق إلى قوائم المنشور في الخطّ الزمنيّ</string>
-    <string name="piko_newx_server_logs_saved">تم حفظ سجلات الخادم في Download/piko-server-logs.txt</string>
-    <string name="piko_newx_server_logs_save_failed">تعذر حفظ سجلات خادم X</string>
     <string name="piko_newx_reply_sort_relevance">الردود الأكثر صلةً</string>
     <string name="piko_newx_reply_sort_recency">الردود الأحدث</string>
     <string name="piko_newx_reply_sort_likes">الردود الأكثر إعجابًا</string>
@@ -154,8 +148,6 @@
     <string name="piko_newx_dynamic_color_like_summary">يستخدم لون التمييز الديناميكي للمنشورات المُعجَب بها. تحذير: هذا يعطّل حركة Lottie للقلب.</string>
     <string name="piko_newx_disable_blur_title">تعطيل ضبابية إنشاء</string>
     <string name="piko_newx_disable_blur_summary">يُزيل الضبابية من واجهة الإنشاء في X، مع الحفاظ على تلوين الخلفية المُعدّ وتأثيرات التعتيم</string>
-    <string name="piko_newx_browse_tweet_object_title">تصفح تفاصيل التغريدة</string>
-    <string name="piko_newx_browse_tweet_object_summary">يضيف خيار تصحيح لفحص عناصر التغريدة في قوائم المنشور</string>
     <string name="piko_newx_group_inline_download_title">التنزيل المضمّن</string>
     <string name="piko_newx_group_inline_download_summary">تخصيص محدّد التنزيل المضمّن للوسائط</string>
     <string name="piko_newx_inline_download_button_title">عرض زر التنزيل المضمّن</string>

@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">Inspecione os dados internos do NewX nos menus de postagem</string>
     <string name="piko_newx_logging_title">Habilitar registro</string>
     <string name="piko_newx_logging_summary">Grava mensagens de diagnóstico NewX no log do aplicativo</string>
-    <string name="piko_newx_server_logging_title">Capturar erros do servidor</string>
-    <string name="piko_newx_server_logging_summary">Mantém os erros analisados do servidor NewX na memória até que sejam exportados</string>
-    <string name="piko_newx_save_server_logs_title">Salvar logs do servidor</string>
-    <string name="piko_newx_save_server_logs_summary">Exporta os erros capturados do servidor para Download/piko-server-logs.txt</string>
     <string name="piko_newx_crash_app_title">Crashar o aplicativo</string>
     <string name="piko_newx_crash_app_summary">O aplicativo trava imediatamente para testar o registro de falhas</string>
     <string name="piko_newx_crash_post_option_title">Item de menu de publicação de falha</string>
     <string name="piko_newx_crash_post_option_summary">Adiciona uma opção de falha aos menus de postagens da linha do tempo</string>
-    <string name="piko_newx_server_logs_saved">Registros do servidor salvos em Download/piko-server-logs.txt</string>
-    <string name="piko_newx_server_logs_save_failed">Não foi possível salvar os logs do servidor NewX</string>
     <string name="piko_newx_reply_sort_relevance">Respostas relevantes</string>
     <string name="piko_newx_reply_sort_recency">Respostas recentes</string>
     <string name="piko_newx_reply_sort_likes">Respostas mais curtidas</string>
@@ -154,8 +148,6 @@
     <string name="piko_newx_dynamic_color_like_summary">Usa o acento dinâmico para publicações curtidas. Aviso: Isso desativa a animação de coração da Lottie.</string>
     <string name="piko_newx_disable_blur_title">Desativar Desfoque</string>
     <string name="piko_newx_disable_blur_summary">Remove o desfoque da interface do usuário do NewX Compose, mantendo a tonalidade de fundo e os efeitos de scrim configurados</string>
-    <string name="piko_newx_browse_tweet_object_title">Procurar objeto do tweet</string>
-    <string name="piko_newx_browse_tweet_object_summary">Adiciona uma opção de depuração para inspecionar o objeto tweet nos menus de postagem</string>
     <string name="piko_newx_group_inline_download_title">Download em linha</string>
     <string name="piko_newx_group_inline_download_summary">Personalize o seletor de download de mídia embutido</string>
     <string name="piko_newx_inline_download_button_title">Exibir botão de download embutido</string>

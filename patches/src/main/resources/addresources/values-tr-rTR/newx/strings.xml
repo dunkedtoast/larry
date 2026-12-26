@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">Gönderi menülerinden NewX’in dahili verilerini inceleyin</string>
     <string name="piko_newx_logging_title">Kayıt tutmayı etkinleştir</string>
     <string name="piko_newx_logging_summary">Uygulama günlüğüne NewX tanılama mesajları yazar</string>
-    <string name="piko_newx_server_logging_title">Sunucu hatalarını yakalama</string>
-    <string name="piko_newx_server_logging_summary">Ayrıştırılmış NewX sunucu hatalarını, dışa aktarılana kadar bellekte tutar</string>
-    <string name="piko_newx_save_server_logs_title">Sunucu kayıtlarını kaydet</string>
-    <string name="piko_newx_save_server_logs_summary">Yakalanan sunucu hatalarını Download/piko-server-logs.txt dosyasına dışa aktarır</string>
     <string name="piko_newx_crash_app_title">Uygulamayı çökert</string>
     <string name="piko_newx_crash_app_summary">Çökme günlüğünü test etmek için uygulamayı anında çökertir</string>
     <string name="piko_newx_crash_post_option_title">Crash post menü öğesi</string>
     <string name="piko_newx_crash_post_option_summary">Akışta gönderi menülerine bir \'çökme\' seçeneği ekler</string>
-    <string name="piko_newx_server_logs_saved">Sunucu günlükleri Download/piko-server-logs.txt adresine kaydedildi</string>
-    <string name="piko_newx_server_logs_save_failed">NewX sunucu günlükleri kaydedilemedi</string>
     <string name="piko_newx_reply_sort_relevance">Konuyla ilgili yanıtlar</string>
     <string name="piko_newx_reply_sort_recency">Son yanıtlar</string>
     <string name="piko_newx_reply_sort_likes">En beğenilen yanıtlar</string>
@@ -154,8 +148,6 @@
     <string name="piko_newx_dynamic_color_like_summary">Beğenilen gönderiler için dinamik vurgu kullanır. Uyarı: Bu, kalp şeklindeki Lottie animasyonunu devre dışı bırakır.</string>
     <string name="piko_newx_disable_blur_title">Compose bulanıklığını devre dışı bırak</string>
     <string name="piko_newx_disable_blur_summary">Yapılandırılmış arka plan tonu ve scrim efektlerini korurken NewX Compose kullanıcı arayüzündeki bulanıklığı giderir</string>
-    <string name="piko_newx_browse_tweet_object_title">Tweet nesnesine göz at</string>
-    <string name="piko_newx_browse_tweet_object_summary">Gönderim menülerinde tweet nesnesini incelemek için bir hata ayıklama seçeneği ekler</string>
     <string name="piko_newx_group_inline_download_title">Sayfa içi indirme</string>
     <string name="piko_newx_group_inline_download_summary">Satır içi medya indirme seçicisini özelleştirin</string>
     <string name="piko_newx_inline_download_button_title">Satır içi indirme düğmesini göster</string>

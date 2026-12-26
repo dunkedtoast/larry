@@ -86,16 +86,10 @@
     <string name="piko_newx_group_debug_tools_summary">Sprawdzaj wewnętrzne dane NewX z poziomu menu wpisów</string>
     <string name="piko_newx_logging_title">Włącz rejestrowanie</string>
     <string name="piko_newx_logging_summary">Zapisuje komunikaty diagnostyczne NewX w dzienniku aplikacji</string>
-    <string name="piko_newx_server_logging_title">Przechwytuj błędy serwera</string>
-    <string name="piko_newx_server_logging_summary">Przechowuje przeanalizowane błędy serwera NewX w pamięci do momentu ich wyeksportowania</string>
-    <string name="piko_newx_save_server_logs_title">Zapisz dzienniki serwera</string>
-    <string name="piko_newx_save_server_logs_summary">Eksportuje przechwycone błędy serwera do pliku Download/piko-server-logs.txt</string>
     <string name="piko_newx_crash_app_title">Wymuś awarię aplikacji</string>
     <string name="piko_newx_crash_app_summary">Natychmiast wywołuje awarię aplikacji w celu przetestowania rejestrowania błędów</string>
     <string name="piko_newx_crash_post_option_title">Opcja wymuszenia awarii w menu wpisu</string>
     <string name="piko_newx_crash_post_option_summary">Dodaje opcję wymuszenia awarii do menu wpisów na osi czasu</string>
-    <string name="piko_newx_server_logs_saved">Zapisano dzienniki serwera w Download/piko-server-logs.txt</string>
-    <string name="piko_newx_server_logs_save_failed">Nie udało się zapisać dzienników serwera NewX</string>
     <string name="piko_newx_reply_sort_relevance">Najtrafniejsze odpowiedzi</string>
     <string name="piko_newx_reply_sort_recency">Najnowsze odpowiedzi</string>
     <string name="piko_newx_reply_sort_likes">Najbardziej lubiane odpowiedzi</string>
@@ -154,8 +148,6 @@
     <string name="piko_newx_dynamic_color_like_summary">Używa dynamicznego koloru akcentu dla polubionych wpisów. Uwaga: wyłącza to animację serduszka Lottie.</string>
     <string name="piko_newx_disable_blur_title">Wyłącz rozmycie Compose</string>
     <string name="piko_newx_disable_blur_summary">Usuwa efekt rozmycia z interfejsu Compose w NewX, zachowując skonfigurowane zabarwienie tła i efekty przyciemnienia</string>
-    <string name="piko_newx_browse_tweet_object_title">Przeglądaj obiekt wpisu</string>
-    <string name="piko_newx_browse_tweet_object_summary">Dodaje do menu wpisów opcję debugowania pozwalającą zbadać obiekt wpisu</string>
     <string name="piko_newx_group_inline_download_title">Pobieranie bezpośrednie</string>
     <string name="piko_newx_group_inline_download_summary">Dostosuj okno wyboru pobierania multimediów bezpośrednio ze wpisu</string>
     <string name="piko_newx_inline_download_button_title">Pokaż przycisk pobierania pod wpisem</string>
