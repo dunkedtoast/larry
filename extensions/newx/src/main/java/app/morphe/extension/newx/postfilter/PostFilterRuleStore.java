@@ -8,10 +8,12 @@ import org.json.JSONObject;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashSet;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
 import java.util.UUID;
+import java.util.regex.Pattern;
 
 import app.morphe.extension.newx.settings.NewXLogger;
 import app.morphe.extension.shared.settings.BooleanSetting;
@@ -26,6 +28,7 @@ public final class PostFilterRuleStore {
         BLANK_PHRASE,
         NO_SCOPE,
         DUPLICATE_PHRASE,
+        INVALID_REGEX,
     }
 
     public static final class ValidationException extends IllegalArgumentException {
@@ -42,26 +45,72 @@ public final class PostFilterRuleStore {
     }
 
     public static final class Snapshot {
-        private static final Snapshot EMPTY = new Snapshot(Collections.emptyList());
+        static final Snapshot EMPTY = new Snapshot(Collections.emptyList());
         private final List<PostFilterRule> rules;
         private final List<String> contentPhrases;
         private final List<String> usernamePhrases;
+        private final List<Pattern> contentPatterns;
+        private final List<Pattern> usernamePatterns;
+        private final boolean hideEngagementBait;
+        private volatile Snapshot engagementBaitVariant;
         // Built once on first filter pass; snapshots are cached, so the
         // automaton cost amortizes across all timeline loads until rules change.
         private volatile PhraseMatcher contentMatcher;
         private volatile PhraseMatcher usernameMatcher;
 
         private Snapshot(List<PostFilterRule> source) {
+            this(source, false);
+        }
+
+        private Snapshot(List<PostFilterRule> source, boolean hideEngagementBait) {
+            this.hideEngagementBait = hideEngagementBait;
             rules = Collections.unmodifiableList(new ArrayList<>(source));
             List<String> content = new ArrayList<>();
             List<String> usernames = new ArrayList<>();
+            List<Pattern> contentRegexes = new ArrayList<>();
+            List<Pattern> usernameRegexes = new ArrayList<>();
             for (PostFilterRule rule : rules) {
                 if (!rule.isEnabled()) continue;
+                if (rule.isRegex()) {
+                    Pattern pattern = rule.getPattern();
+                    if (pattern == null) continue;
+                    if (rule.matchesContent()) contentRegexes.add(pattern);
+                    if (rule.matchesUsernames()) usernameRegexes.add(pattern);
+                    continue;
+                }
                 if (rule.matchesContent()) content.add(rule.getNormalizedPhrase());
                 if (rule.matchesUsernames()) usernames.add(rule.getNormalizedPhrase());
             }
             contentPhrases = Collections.unmodifiableList(content);
             usernamePhrases = Collections.unmodifiableList(usernames);
+            contentPatterns = Collections.unmodifiableList(contentRegexes);
+            usernamePatterns = Collections.unmodifiableList(usernameRegexes);
+        }
+
+        /**
+         * The same rules plus engagement-bait detection. Cached, because timeline results are
+         * memoized by snapshot identity.
+         */
+        public Snapshot withEngagementBait() {
+            if (hideEngagementBait) return this;
+            Snapshot variant = engagementBaitVariant;
+            if (variant != null) return variant;
+            synchronized (this) {
+                if (engagementBaitVariant == null) engagementBaitVariant = new Snapshot(rules, true);
+                return engagementBaitVariant;
+            }
+        }
+
+        boolean hidesEngagementBait() {
+            return hideEngagementBait;
+        }
+
+        List<Pattern> contentPatterns() {
+            return contentPatterns;
+        }
+
+        List<Pattern> usernamePatterns() {
+            return usernamePatterns;
         }
 
         public List<PostFilterRule> getRules() {
@@ -93,15 +142,15 @@ public final class PostFilterRuleStore {
         }
 
         public boolean hasEnabledRules() {
-            return !contentPhrases.isEmpty() || !usernamePhrases.isEmpty();
+            return hasContentRules() || hasUsernameRules();
         }
 
         public boolean hasContentRules() {
-            return !contentPhrases.isEmpty();
+            return hideEngagementBait || !contentPhrases.isEmpty() || !contentPatterns.isEmpty();
         }
 
         public boolean hasUsernameRules() {
-            return !usernamePhrases.isEmpty();
+            return !usernamePhrases.isEmpty() || !usernamePatterns.isEmpty();
         }
     }
 
@@ -124,6 +173,10 @@ public final class PostFilterRuleStore {
 
     public static PostFilterRuleStore shared() {
         return Holder.INSTANCE;
+    }
+
+    public static Snapshot emptySnapshot() {
+        return Snapshot.EMPTY;
     }
 
     public static Snapshot snapshotOf(List<PostFilterRule> rules) {
@@ -149,17 +202,77 @@ public final class PostFilterRuleStore {
         }
     }
 
-    public PostFilterRule add(String phrase, boolean matchContent, boolean matchUsernames) {
-        return save(null, phrase, matchContent, matchUsernames);
+    /**
+     * Adds an enabled rule for each line of the text. Blank lines are ignored.
+     *
+     * @return The lines that were not added because they already have a rule.
+     * @throws ValidationException if there is nothing to add.
+     */
+    public List<String> add(String phrases, boolean matchContent, boolean matchUsernames) {
+        ensureLoaded();
+        synchronized (lock) {
+            List<PostFilterRule> updated = new ArrayList<>(cachedSnapshot.rules);
+            Set<String> existing = new HashSet<>();
+            for (PostFilterRule rule : updated) existing.add(rule.getNormalizedPhrase());
+
+            Set<String> added = new HashSet<>();
+            List<String> skipped = new ArrayList<>();
+            for (String line : phrases.split("\n")) {
+                PostFilterRule rule = new PostFilterRule(
+                        UUID.randomUUID().toString(),
+                        line.trim(),
+                        matchContent,
+                        matchUsernames,
+                        true
+                );
+                String normalized = rule.getNormalizedPhrase();
+                if (normalized.isEmpty()) continue;
+                if (rule.hasInvalidRegex()) throw new ValidationException(ValidationError.INVALID_REGEX);
+                if (existing.contains(normalized)) {
+                    skipped.add(rule.getPhrase());
+                } else if (added.add(normalized)) {
+                    updated.add(rule);
+                }
+            }
+
+            if (added.isEmpty() && skipped.isEmpty()) {
+                throw new ValidationException(ValidationError.BLANK_PHRASE);
+            }
+            if (!matchContent && !matchUsernames) {
+                throw new ValidationException(ValidationError.NO_SCOPE);
+            }
+            if (added.isEmpty()) {
+                throw new ValidationException(ValidationError.DUPLICATE_PHRASE);
+            }
+            publish(updated);
+            return skipped;
+        }
     }
 
-    public PostFilterRule update(
+    public void update(
             String id,
             String phrase,
             boolean matchContent,
             boolean matchUsernames
     ) {
-        return save(id, phrase, matchContent, matchUsernames);
+        ensureLoaded();
+        String trimmedPhrase = phrase.trim();
+        synchronized (lock) {
+            validate(trimmedPhrase, matchContent, matchUsernames, id);
+            List<PostFilterRule> updated = new ArrayList<>(cachedSnapshot.rules);
+            int index = indexOf(updated, id);
+            if (index < 0) {
+                throw new IllegalArgumentException("Unknown post-filter rule: " + id);
+            }
+            updated.set(index, new PostFilterRule(
+                    id,
+                    trimmedPhrase,
+                    matchContent,
+                    matchUsernames,
+                    updated.get(index).isEnabled()
+            ));
+            publish(updated);
+        }
     }
 
     public void remove(String id) {
@@ -186,44 +299,11 @@ public final class PostFilterRuleStore {
         }
     }
 
-    private PostFilterRule save(
-            @Nullable String id,
-            String phrase,
-            boolean matchContent,
-            boolean matchUsernames
-    ) {
-        ensureLoaded();
-        String trimmedPhrase = phrase == null ? "" : phrase.trim();
-        synchronized (lock) {
-            validate(trimmedPhrase, matchContent, matchUsernames, id);
-            List<PostFilterRule> updated = new ArrayList<>(cachedSnapshot.rules);
-            int existingIndex = id == null ? -1 : indexOf(updated, id);
-            if (id != null && existingIndex < 0) {
-                throw new IllegalArgumentException("Unknown post-filter rule: " + id);
-            }
-            boolean enabled = existingIndex < 0 || updated.get(existingIndex).isEnabled();
-            PostFilterRule saved = new PostFilterRule(
-                    id == null ? UUID.randomUUID().toString() : id,
-                    trimmedPhrase,
-                    matchContent,
-                    matchUsernames,
-                    enabled
-            );
-            if (existingIndex < 0) {
-                updated.add(saved);
-            } else {
-                updated.set(existingIndex, saved);
-            }
-            publish(updated);
-            return saved;
-        }
-    }
-
     private void validate(
             String phrase,
             boolean matchContent,
             boolean matchUsernames,
-            @Nullable String editedId
+            String editedId
     ) {
         if (PostFilterRule.normalize(phrase).isEmpty()) {
             throw new ValidationException(ValidationError.BLANK_PHRASE);
@@ -231,7 +311,9 @@ public final class PostFilterRuleStore {
         if (!matchContent && !matchUsernames) {
             throw new ValidationException(ValidationError.NO_SCOPE);
         }
-        String normalized = PostFilterRule.normalize(phrase);
+        PostFilterRule candidate = new PostFilterRule("", phrase, matchContent, matchUsernames, true);
+        if (candidate.hasInvalidRegex()) throw new ValidationException(ValidationError.INVALID_REGEX);
+        String normalized = candidate.getNormalizedPhrase();
         for (PostFilterRule rule : cachedSnapshot.rules) {
             if (rule.getId().equals(editedId)) continue;
             if (rule.getNormalizedPhrase().equals(normalized)) {
