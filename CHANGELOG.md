@@ -2,7 +2,10 @@
 
 - Smaller app: identity check files are removed, and translations you do not need can be removed too
 - Removed the Instagram and old Twitter patches that came with piko
-- Removed the notification tabs patch and two debugging patches
+- The glass bar moves to the middle on screens without a button beside it
+- Removed 11 rarely used patches that were off by default, the notification tabs patch, two debugging patches and the test buttons in the settings
+- The original X colors are the default theme, and the Grok button on profiles is hidden by default
+- Clearer texts in the settings
 
 # 1.0.0 (2026-12-26)
 
