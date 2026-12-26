@@ -6,6 +6,7 @@
 - Retweet, share and post menu sheets are glass with a live blur, with a switch in Appearance to turn it off
 - A video that ends no longer moves on to the next one. X's own auto-advance switch in the player still works
 - New loading animation: pulling to refresh draws a light around the bird in the top bar
+- Tapping Home while on Home goes back to the top. "Keep your place on Home" in the settings turns that off
 - Removed 11 rarely used patches that were off by default, the notification tabs patch, two debugging patches and the test buttons in the settings
 - The original X colors are the default theme, and the Grok button on profiles is hidden by default
 - Clearer texts in the settings

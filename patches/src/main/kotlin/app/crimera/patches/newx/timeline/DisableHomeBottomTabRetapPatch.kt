@@ -57,7 +57,7 @@ private object HomeBottomTabCollectorFingerprint : Fingerprint(
 @Suppress("unused")
 val disableHomeBottomTabRetapPatch = patch(
     name = "NewX: Keep your place on Home",
-    description = "Tapping the selected Home tab no longer scrolls to the top. The top X logo still works.",
+    description = "Adds an option to stop the selected Home tab from scrolling to the top when you tap it. Off by default.",
 ) {
     unsupportedOnMount()
     compatibleWith(COMPATIBILITY_NEW_X)
@@ -68,7 +68,7 @@ val disableHomeBottomTabRetapPatch = patch(
         category = Categories.NAVIGATION,
         strings = settingStrings("piko_newx_disable_bottom_home_retap_title", summary = "piko_newx_disable_bottom_home_retap_summary"),
         order = 10,
-        defaultValue = true,
+        defaultValue = false,
     )
 
     execute {
