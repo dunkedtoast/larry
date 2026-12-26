@@ -2,6 +2,10 @@
 
 A calmer X app for Android, with the old Twitter look.
 
+[![Larry release video](docs/media/larry.webp)](https://github.com/dunkedtoast/larry/blob/main/docs/media/larry.mp4)
+
+<sub>Click to watch with sound. Music: Deep Urban by Eugenio Mininni, from Mixkit.</sub>
+
 **[Download the latest build](https://github.com/dunkedtoast/larry/releases/latest)**
 
 ## What's different
