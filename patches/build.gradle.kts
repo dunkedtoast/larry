@@ -18,7 +18,7 @@ configurations.configureEach {
 patches {
     about {
         name = "Larry"
-        description = "Morphe patches focused on Twitter, NewX and Instagram"
+        description = "Patches for Twitter and X"
         source = "git@github.com:dunkedtoast/larry.git"
         author = "dunkedtoast, based on piko by crimera"
         contact = "na"
@@ -51,15 +51,7 @@ dependencies {
 
 tasks {
     processResources {
-        dependsOn(":extensions:instagram:generateRecommendedFlags")
-        from(rootProject.file("docs/mappings/recommended_flags")) {
-            include("*.json")
-            into("instagram/recommended_flags")
-        }
         from(rootProject.file("NOTICE"))
-        from(rootProject.file("extensions/instagram/src/main/java/app/morphe/extension/instagram/theme/mcu/LICENSE")) {
-            into("licenses/material-color-utilities")
-        }
     }
 
     matching { it.name == "check" || it.name == "buildAndroid" || it.name == "jar" }.configureEach {
@@ -99,9 +91,5 @@ tasks {
 
         classpath = sourceSets["main"].runtimeClasspath
         mainClass.set("app.morphe.util.PatchListGeneratorKt")
-    }
-    // Used by gradle-semantic-release-plugin.
-    publish {
-        dependsOn("generatePatchesList")
     }
 }

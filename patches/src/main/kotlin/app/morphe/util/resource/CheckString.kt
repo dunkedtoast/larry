@@ -50,7 +50,6 @@ internal fun main(args: Array<String>) {
 
     val localizedAppIds =
         listOf(
-            "instagram",
             "newx",
             "shared",
             "twitter",
