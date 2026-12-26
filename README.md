@@ -19,6 +19,7 @@ A calmer X app for Android, with the old Twitter look.
 - Short sidebar without Premium, Calls, Creator Studio and bots
 - Likes and Bookmarks instead of History
 - Twitter name, icon and opening screen
+- From 1.1.0: about 13 MB smaller, without the identity check files. The optional "Remove languages" patch saves about 26 MB more
 
 Optional, in **Settings and privacy > Larry Settings**:
 
