@@ -1,7 +1,15 @@
 package app.morphe.extension.newx.misc;
 
+import android.animation.ValueAnimator;
+import android.content.res.Resources;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.animation.DecelerateInterpolator;
+
 import app.morphe.extension.crimera.settings.SettingsRegistry;
 import app.morphe.extension.newx.settings.NewXLogger;
+
+import kotlin.jvm.functions.Function1;
 
 /** Decides whether X uses its liquid-glass bottom bar. */
 public final class GlassNavigationBar {
@@ -13,7 +21,93 @@ public final class GlassNavigationBar {
     private static Object replyBoxOnScreen;
     private static volatile boolean stockHidden;
 
+    // Measured on the bar of X: its margin, and what the patch leaves of its width.
+    private static final float BAR_MARGIN = 20f;
+    private static final float BAR_WIDTH_LOST = 2 * BAR_MARGIN + 14f;
+    private static final float BAR_SCALE = 0.85f;
+    /** Lowers the scaled bar by 3dp, onto the middle of the button. */
+    private static final float ROW_PIVOT_Y = 0.5f + 3f / (62f * (1f - BAR_SCALE));
+    private static final long SLIDE_MS = 260;
+    /** Longer than the moment without a button while one screen replaces another. */
+    private static final long SETTLE_MS = 90;
+
+    private static Handler handler;
+    private static final Runnable CENTER = () -> slideTo(1f);
+    private static final Function1<Object, Object> BUTTON_SHOWN = scope -> {
+        onButtonShown();
+        return new GlassBarButtonGone();
+    };
+    private static int buttons;
+    /** From 0, beside the button, to 1, in the middle of the screen. */
+    private static float centered;
+    private static Object centeredState;
+    private static ValueAnimator slide;
+
     private GlassNavigationBar() {
+    }
+
+    /** Injection point: runs while a button beside the bar is composed. */
+    public static void followButton(Object composer) {
+        runEffect(BUTTON_SHOWN, BUTTON_SHOWN, composer);
+    }
+
+    /** Replaced by the patch. */
+    public static void runEffect(Object key, Object effect, Object composer) {
+    }
+
+    private static void onButtonShown() {
+        buttons++;
+        handler().removeCallbacks(CENTER);
+        slideTo(0f);
+    }
+
+    static void onButtonGone() {
+        buttons = Math.max(0, buttons - 1);
+        if (buttons == 0) settleWithoutButton();
+    }
+
+    private static Handler handler() {
+        if (handler == null) handler = new Handler(Looper.getMainLooper());
+        return handler;
+    }
+
+    private static void settleWithoutButton() {
+        handler().removeCallbacks(CENTER);
+        handler().postDelayed(CENTER, SETTLE_MS);
+    }
+
+    private static void slideTo(float target) {
+        if (slide != null) slide.cancel();
+        if (centered == target) return;
+        slide = ValueAnimator.ofFloat(centered, target);
+        slide.setDuration(SLIDE_MS);
+        slide.setInterpolator(new DecelerateInterpolator(1.6f));
+        slide.addUpdateListener(animator -> {
+            centered = (float) animator.getAnimatedValue();
+            if (centeredState != null) writeState(centeredState, centered);
+        });
+        slide.start();
+    }
+
+    /** The point to scale around, as a fraction of the bar's width, that puts the bar in the middle. */
+    static float centerPivot(float screenWidth) {
+        float full = screenWidth - BAR_WIDTH_LOST;
+        float shift = (screenWidth - full * BAR_SCALE) / 2f - BAR_MARGIN;
+        return Math.max(0f, Math.min(1f, shift / (full * (1f - BAR_SCALE))));
+    }
+
+    /** Compose packs the two coordinates into one long. */
+    private static long currentOrigin() {
+        if (centeredState == null) {
+            centeredState = newState(centered);
+            if (buttons == 0) settleWithoutButton();
+        }
+        // Read the state every time, so that Compose lays the bar out again while it slides.
+        Object value = readState(centeredState);
+        float progress = value instanceof Float fraction ? fraction : 0f;
+        android.util.DisplayMetrics metrics = Resources.getSystem().getDisplayMetrics();
+        float x = progress * centerPivot(metrics.widthPixels / metrics.density);
+        return (long) Float.floatToRawIntBits(x) << 32 | Float.floatToRawIntBits(ROW_PIVOT_Y) & 0xFFFFFFFFL;
     }
 
     /** Injection point: receives X's own feature switch value. */
@@ -48,11 +142,11 @@ public final class GlassNavigationBar {
 
     /** Injection point: sizes the bar and leaves room for the button beside it. */
     public static Object layoutBar(Object modifier) {
-        return keepExpanded() ? padEnd(scaleFromLeft(modifier)) : scale(modifier);
+        return keepExpanded() ? padEnd(scaleAround(modifier, currentOrigin())) : scale(modifier);
     }
 
     /** Replaced by the patch. */
-    public static Object scaleFromLeft(Object modifier) {
+    public static Object scaleAround(Object modifier, long origin) {
         return modifier;
     }
 

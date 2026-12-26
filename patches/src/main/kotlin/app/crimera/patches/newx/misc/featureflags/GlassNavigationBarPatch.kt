@@ -53,12 +53,6 @@ private const val MODIFIER = "Landroidx/compose/ui/Modifier;"
 private const val OBJECT = "Ljava/lang/Object;"
 private const val SCALE = 0.85f
 
-/**
- * X centres the button on the 56dp collapsed bar, which is 3dp below the centre of the 62dp expanded
- * one. Scaling about this point moves the bar down by those 3dp.
- */
-private const val ROW_PIVOT_Y = 0.5f + 3f / (62f * (1f - SCALE))
-
 /** Width in dp given up by the bar so that it ends just before the post button. */
 private const val BUTTON_ROOM = 14f
 
@@ -67,6 +61,10 @@ private const val REPLY_BOX = 1
 
 /** Width in dp left uncovered at the end of the row for the post button. */
 private const val SHIELD_GAP = 80f
+
+private const val FUNCTION1 = "Lkotlin/jvm/functions/Function1;"
+private const val COMPOSER = "Landroidx/compose/runtime/Composer;"
+private const val GLASS_BUTTON_GONE = "Lapp/morphe/extension/newx/misc/GlassBarButtonGone;"
 
 private object GlassBottomBarFingerprint : Fingerprint(
     definingClass = GLASS_SCOPE,
@@ -140,7 +138,7 @@ val newXGlassNavigationBarPatch =
             dockPostButton()
             uncoverPostButton()
             scaleChatButton()
-            hideBarBehindReplyBox()
+            followButtons(effectResult = hideBarBehindReplyBox())
         }
     }
 
@@ -171,17 +169,18 @@ private fun scaleBar() {
         returnObject(bridge.p0Register)
     }
 
-    // The bar scales towards its left edge, which leaves room for the post button on the right.
+    // Scaling around the left edge leaves room for the post button on the right, and moving that point
+    // to the right moves the bar to the middle.
     val layer = composeModifier("Landroidx/compose/ui/graphics/", "FFFFFFJLandroidx/compose/ui/graphics/g1;ZII")
-    mutableClassDefBy(GLASS_EXTENSION).replaceBridge("scaleFromLeft", OBJECT, OBJECT, additionalRegisters = 24) { bridge ->
+    mutableClassDefBy(GLASS_EXTENSION).replaceBridge("scaleAround", "${OBJECT}J", OBJECT, additionalRegisters = 24) { bridge ->
         // Laid out in argument order, so the call needs no register shuffling around the long.
         move(0, bridge.p0Register, OBJECT)
         checkCast(0, MODIFIER)
         constInt(1, SCALE.toRawBits())
         constInt(2, SCALE.toRawBits())
         (3..6).forEach { constInt(it, 0) }
-        // Transform origin: x = 0 in the high word, y in the low word.
-        constLong(7, ROW_PIVOT_Y.toRawBits().toLong())
+        // Transform origin: x in the high word, y in the low word.
+        move(7, bridge.p0Register + 1, "J")
         constInt(9, 0)
         constInt(10, 0)
         constInt(11, 0)
@@ -307,9 +306,9 @@ private fun MutableMethod.reportCollapsed(index: Int) {
 
 /**
  * A reply box registers with the bar while it is on screen, and X counts those registrations. The bar
- * is hidden for as long as there is one.
+ * is hidden for as long as there is one. Returns the type that Compose expects back from an effect.
  */
-private fun hideBarBehindReplyBox() {
+private fun hideBarBehindReplyBox(): String {
     val glass = mutableListOf<ClassDef>()
     classDefForEach { if (it.type.startsWith(GLASS_SCOPE)) glass += it }
 
@@ -456,6 +455,7 @@ private fun hideBarBehindReplyBox() {
     method.insertHook(index = 0, relocateBranchTargets = false) {
         invokeStatic(methodReference("$GLASS_EXTENSION->rememberHidden(Z)V"), flag)
     }
+    return requireExactlyOne("Compose effect result", disposerClass.interfaces.toList())
 }
 
 /** An expanded bar absorbs taps across the whole row, which would include the docked post button. */
@@ -487,8 +487,50 @@ private fun uncoverPostButton() {
     }
 }
 
+/**
+ * Tells the extension when a button comes and goes, so the bar can use the free space. A Compose effect
+ * runs when the button is first shown and is disposed of with it.
+ */
+private fun followButtons(effectResult: String) {
+    val effects = mutableListOf<Method>()
+    classDefForEach { classDef ->
+        if (classDef.type.startsWith("Landroidx/compose/runtime/")) {
+            classDef.methods.filterTo(effects) {
+                AccessFlags.STATIC.isSet(it.accessFlags) && it.returnType == "V" &&
+                    it.parameterTypes.joinToString("") == "$OBJECT$FUNCTION1$COMPOSER"
+            }
+        }
+    }
+    val effect = requireExactlyOne("Compose disposable effect", effects)
+    mutableClassDefBy(GLASS_EXTENSION).replaceBridge("runEffect", "$OBJECT$OBJECT$OBJECT", "V") { bridge ->
+        val key = bridge.p0Register
+        checkCast(key + 1, FUNCTION1)
+        checkCast(key + 2, COMPOSER)
+        invokeStatic(methodReference("${effect.definingClass}->${effect.name}($OBJECT$FUNCTION1$COMPOSER)V"), key, key + 1, key + 2)
+        returnVoid()
+    }
+    // What an effect returns has to be of Compose's own type, which has a new name in every release.
+    mutableClassDefBy(GLASS_BUTTON_GONE).interfaces.add(effectResult)
+
+    listOf(postButton(), chatButton()).forEach { button ->
+        val body = button.instructions.toList()
+        val check = body.indexOfFirst { instruction ->
+            instruction.getReference<MethodReference>()?.let {
+                it.definingClass.startsWith("Landroidx/compose/runtime/") && it.returnType == "Z" && it.parameterTypes.joinToString("") == "IZ"
+            } == true
+        }
+        if (check < 0 || body.getOrNull(check + 2)?.opcode != Opcode.IF_EQZ) {
+            throw PatchException("NewX button $button no longer checks whether to compose")
+        }
+        val composer = body[check].registersUsed.first()
+        button.insertHook(index = check + 3, relocateBranchTargets = false) {
+            invokeStatic(methodReference("$GLASS_EXTENSION->followButton($OBJECT)V"), composer)
+        }
+    }
+}
+
 /** Chat uses a plain floating button with the same 56dp size as the post button. */
-private fun scaleChatButton() {
+private fun chatButton(): MutableMethod {
     val size = 56f.toRawBits()
     fun Method.sizeIndex() =
         implementation?.instructions?.indexOfFirst { (it as? NarrowLiteralInstruction)?.narrowLiteral == size } ?: -1
@@ -506,8 +548,12 @@ private fun scaleChatButton() {
         }.forEach { buttons += classDef.type to it }
     }
     val (type, original) = requireExactlyOne("NewX floating button", buttons)
-    val method = mutableClassDefBy(type).methods.single { MethodUtil.methodSignaturesMatch(it, original) }
-    val literal = method.sizeIndex()
+    return mutableClassDefBy(type).methods.single { MethodUtil.methodSignaturesMatch(it, original) }
+}
+
+private fun scaleChatButton() {
+    val method = chatButton()
+    val literal = method.instructions.indexOfFirst { (it as? NarrowLiteralInstruction)?.narrowLiteral == 56f.toRawBits() }
     val sized = literal + 1
     if (method.instructions[sized].getReference<MethodReference>()?.returnType != MODIFIER) {
         throw PatchException("NewX floating button size is not applied to a modifier")
@@ -520,14 +566,13 @@ private fun scaleChatButton() {
     }
 }
 
-/** Keeps the post button the size of the collapsed bar beside it; both are 56dp before scaling. */
-private fun scalePostButton() {
-    fun Instruction.isLayerModifier() =
-        getReference<MethodReference>()?.let {
-            it.definingClass.startsWith("Landroidx/compose/ui/graphics/") && it.returnType == MODIFIER &&
-                it.parameterTypes.map(CharSequence::toString) == listOf(MODIFIER, "Lkotlin/jvm/functions/Function1;")
-        } == true
+private fun Instruction.isLayerModifier() =
+    getReference<MethodReference>()?.let {
+        it.definingClass.startsWith("Landroidx/compose/ui/graphics/") && it.returnType == MODIFIER &&
+            it.parameterTypes.map(CharSequence::toString) == listOf(MODIFIER, FUNCTION1)
+    } == true
 
+private fun postButton(): MutableMethod {
     // R8 merges the composable into an unrelated class, but its zoom parameter keeps its package.
     val owners = mutableListOf<Pair<String, Method>>()
     classDefForEach { classDef ->
@@ -542,7 +587,12 @@ private fun scalePostButton() {
         }.forEach { owners += classDef.type to it }
     }
     val (type, original) = requireExactlyOne("NewX post button", owners)
-    val button = mutableClassDefBy(type).methods.single { MethodUtil.methodSignaturesMatch(it, original) }
+    return mutableClassDefBy(type).methods.single { MethodUtil.methodSignaturesMatch(it, original) }
+}
+
+/** Keeps the post button the size of the collapsed bar beside it; both are 56dp before scaling. */
+private fun scalePostButton() {
+    val button = postButton()
     val layer = button.instructions.indexOfFirst { it.isLayerModifier() }
     val register = (button.instructions[layer + 1] as OneRegisterInstruction).registerA
     button.insertHook(index = layer + 2, relocateBranchTargets = false) {
