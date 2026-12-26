@@ -9,11 +9,22 @@ import app.morphe.extension.crimera.settings.SettingsRegistry;
 /** Filters the initial NewX home timeline tab route array. */
 public final class TimelineTabFilter {
     private static final String SETTING = "newx.timeline.tab_visibility";
+    private static final String HIDE_ADD_TAB = "newx.timeline.hide_add_tab";
     private static final String SHOW_BOTH = "show_both";
     private static final String HIDE_FOR_YOU = "hide_for_you";
     private static final String HIDE_FOLLOWING = "hide_following";
 
     private TimelineTabFilter() {
+    }
+
+    /** Injection point: whether the Add tab was already seen, after which X no longer shows it. */
+    public static boolean addTabSeen(boolean seen) {
+        try {
+            return seen || SettingsRegistry.getBooleanOrDefault(HIDE_ADD_TAB, true);
+        } catch (RuntimeException exception) {
+            NewXLogger.printException(() -> "Failed to hide the Add tab", exception);
+            return seen;
+        }
     }
 
     /**

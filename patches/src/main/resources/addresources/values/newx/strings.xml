@@ -48,6 +48,8 @@
     <string name="piko_newx_group_verified_account_filtering_summary">Filter posts by timeline-reported account verification type</string>
     <string name="piko_newx_group_for_you_filtering_title">For You filtering</string>
     <string name="piko_newx_group_for_you_filtering_summary">Customize topic filtering and the For You tab selector</string>
+    <string name="piko_newx_hide_add_tab_title">Hide the Add tab</string>
+    <string name="piko_newx_hide_add_tab_summary">Removes the tab with the blue dot that suggests timelines to add</string>
     <string name="piko_newx_timeline_tabs_title">Timeline tabs to hide</string>
     <string name="piko_newx_timeline_tabs_summary">Choose which home timeline tab is hidden</string>
     <string name="piko_newx_timeline_tabs_show_both">Show both</string>

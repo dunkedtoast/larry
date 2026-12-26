@@ -9,6 +9,7 @@ import app.crimera.patches.settings.group
 import app.crimera.patches.newx.settings.newXSettings
 import app.crimera.patches.settings.settingStrings
 import app.crimera.patches.settings.singleChoice
+import app.crimera.patches.settings.toggle
 import app.crimera.patches.newx.utils.Constants.COMPATIBILITY_NEW_X
 import app.crimera.patches.newx.utils.Constants.TIMELINE_TAB_FILTER_DESCRIPTOR
 import app.crimera.bytecode.insertHook
@@ -33,11 +34,13 @@ import com.android.tools.smali.dexlib2.iface.instruction.TwoRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.VariableRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.reference.FieldReference
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
+import com.android.tools.smali.dexlib2.iface.reference.StringReference
 import com.android.tools.smali.dexlib2.iface.reference.TypeReference
 
 private const val HOME_TABBED_SCOPE = "Lcom/x/home/tabbed/"
 private const val OBJECT_ARRAY_DESCRIPTOR = "[Ljava/lang/Object;"
 private const val OBJECT_DESCRIPTOR = "Ljava/lang/Object;"
+private const val ADD_TAB_SEEN = "topics_upsell_seen"
 private const val TOPIC_FILTER_FLAG = "co_timeline_topic_filter_enabled"
 private const val TIMELINE_TAB_FILTER_METHOD =
     "$TIMELINE_TAB_FILTER_DESCRIPTOR->filter($OBJECT_DESCRIPTOR)$OBJECT_DESCRIPTOR"
@@ -61,7 +64,7 @@ private data class HomeTabRouteCreation(
 val customizeNewXTimelineTabsPatch =
     patch(
         name = "NewX: Customize timeline tabs",
-        description = "Lets you hide the For You or Following tab from the NewX home timeline.",
+        description = "Hides the Add tab from the NewX home timeline, and lets you hide the For You or Following tab.",
     ) {
         unsupportedOnMount()
         compatibleWith(COMPATIBILITY_NEW_X)
@@ -83,6 +86,13 @@ val customizeNewXTimelineTabsPatch =
                                 choice("hide_for_you", "piko_newx_timeline_tabs_hide_for_you"),
                                 choice("hide_following", "piko_newx_timeline_tabs_hide_following"),
                             ),
+                    )
+                    toggle(
+                        id = "newx.timeline.hide_add_tab",
+                        strings = settingStrings("piko_newx_hide_add_tab_title", summary = "piko_newx_hide_add_tab_summary"),
+                        order = 110,
+                        defaultValue = true,
+                        rebootApp = true,
                     )
                 }
             }
@@ -106,8 +116,24 @@ val customizeNewXTimelineTabsPatch =
                 moveResult(register, OBJECT_DESCRIPTOR)
                 checkCast(register, OBJECT_ARRAY_DESCRIPTOR)
             }
+            match.method.hideAddTab()
         }
     }
+
+/** X stops offering the Add tab, and its blue dot, once it has been seen. */
+private fun MutableMethod.hideAddTab() {
+    val key = requireExactlyOne(
+        "NewX Add tab state in $this",
+        instructions.indices.filter { instructions[it].getReference<StringReference>()?.string == ADD_TAB_SEEN },
+    )
+    val read = (key + 1..key + 4).firstOrNull { instructions[it].getReference<MethodReference>()?.name == "getBoolean" }
+        ?: throw PatchException("NewX no longer reads whether the Add tab was seen")
+    val seen = (instructions[read + 1] as OneRegisterInstruction).registerA
+    insertHook(index = read + 2, relocateBranchTargets = false) {
+        invokeStatic(methodReference("$TIMELINE_TAB_FILTER_DESCRIPTOR->addTabSeen(Z)Z"), seen)
+        moveResult(seen, "Z")
+    }
+}
 
 private fun Method.hasHomeTabRouteCreation(): Boolean {
     val methodInstructions = implementation?.instructions?.toList() ?: return false
