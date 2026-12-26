@@ -52,7 +52,6 @@ internal fun main(args: Array<String>) {
         listOf(
             "newx",
             "shared",
-            "twitter",
             "twitter-bring-back",
         )
 

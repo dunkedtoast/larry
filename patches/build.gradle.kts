@@ -18,7 +18,7 @@ configurations.configureEach {
 patches {
     about {
         name = "Larry"
-        description = "Patches for Twitter and X"
+        description = "Patches for X on Android"
         source = "git@github.com:dunkedtoast/larry.git"
         author = "dunkedtoast, based on piko by crimera"
         contact = "na"
