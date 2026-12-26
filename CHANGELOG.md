@@ -1,3 +1,7 @@
+# Unreleased
+
+- No Grok icon in front of "Translated from" on posts
+
 # 1.1.0 (2026-12-27)
 
 - Smaller app: identity check files are removed, and translations you do not need can be removed too

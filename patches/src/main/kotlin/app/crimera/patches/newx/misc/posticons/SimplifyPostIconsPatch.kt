@@ -1,6 +1,7 @@
 package app.crimera.patches.newx.misc.posticons
 
 import app.crimera.bytecode.RegisterLimit
+import app.crimera.bytecode.Target
 import app.crimera.bytecode.insertHook
 import app.crimera.bytecode.methodReference
 import app.crimera.patches.common.requireExactlyOne
@@ -35,6 +36,7 @@ import com.android.tools.smali.dexlib2.util.MethodUtil
 
 private const val EXTENSION = "$EXTENSION_PACKAGE/misc/PostIcons;"
 private const val OBJECT = "Ljava/lang/Object;"
+private const val COMPOSER = "Landroidx/compose/runtime/Composer;"
 private const val LIST = "Ljava/util/List;"
 private const val ITERABLE = "Ljava/lang/Iterable;"
 private const val GROK_ON_POSTS_SWITCH = "grok_android_analyze_timelines_enabled"
@@ -90,6 +92,7 @@ val simplifyPostIconsPatch =
         execute {
             patchPostState()
             patchGrokSwitch()
+            patchTranslationLabel()
         }
     }
 
@@ -214,6 +217,40 @@ private fun patchActionBarBridges(barType: String) {
         )
         moveResult(state, barType)
         returnObject(state)
+    }
+}
+
+/** The "Translated from" label draws the Grok icon and a gap in front of its text. */
+private fun patchTranslationLabel() {
+    fun Method.iconCalls() = implementation?.instructions?.withIndex()?.filter { (_, instruction) ->
+        instruction.getReference<MethodReference>()?.let {
+            it.returnType == "V" && it.parameterTypes.firstOrNull()?.startsWith("Lcom/x/icons/") == true && COMPOSER in it.parameterTypes.map(CharSequence::toString)
+        } == true
+    }?.map { it.index }.orEmpty()
+
+    val labels = mutableListOf<Pair<String, Method>>()
+    classDefForEach { classDef ->
+        if (classDef.type.startsWith("Lcom/x/ui/common/translation/")) {
+            classDef.methods.filter { it.name == "invoke" && it.iconCalls().isNotEmpty() }.forEach { labels += classDef.type to it }
+        }
+    }
+    val (owner, original) = requireExactlyOne("NewX translation label", labels)
+    val method = mutableClassDefBy(owner).methods.single { MethodUtil.methodSignaturesMatch(it, original) }
+    val icon = requireExactlyOne("NewX translation label icon", method.iconCalls())
+    val gap = method.instructions.withIndex().firstOrNull { (index, instruction) ->
+        index > icon && instruction.getReference<MethodReference>()?.let {
+            it.returnType == "V" && it.parameterTypes.joinToString("") == "${COMPOSER}I"
+        } == true
+    }?.index ?: throw PatchException("NewX translation label has no gap after its icon")
+
+    listOf(gap, icon).forEach { index ->
+        method.insertHook(index = index, relocateBranchTargets = true) {
+            val show = scratchRegister(RegisterLimit.BYTE)
+            constInt(show, 1)
+            invokeStatic(methodReference("$EXTENSION->showGrok(Z)Z"), show)
+            moveResult(show, "Z")
+            ifEqz(show, Target.AfterOriginal(1))
+        }
     }
 }
 
