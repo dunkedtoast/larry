@@ -1,6 +1,7 @@
 # Unreleased
 
 - No Grok or Live button in the toolbar where you write a post. Each has a switch
+- Quieter notifications: no more recommended posts, topics, news and ads
 
 # 1.2.0 (2026-12-27)
 
