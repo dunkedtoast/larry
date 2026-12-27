@@ -1,3 +1,7 @@
+# Unreleased
+
+- No Grok or Live button in the toolbar where you write a post. Each has a switch
+
 # 1.2.0 (2026-12-27)
 
 - Nag shield: X can no longer turn on paywalls, Premium offers, boost buttons or repeated notification prompts from its servers

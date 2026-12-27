@@ -516,6 +516,15 @@
     <string name="piko_newx_composer_undo_summary">Adds undo and redo buttons when you write a post</string>
     <string name="piko_newx_sticky_profile_tabs_title">Keep profile tabs visible</string>
     <string name="piko_newx_sticky_profile_tabs_summary">The tabs on a profile stay at the top while you scroll</string>
+    <string name="piko_newx_hide_composer_grok_title">Hide Grok when writing a post</string>
+    <string name="piko_newx_hide_composer_grok_summary">Removes the Grok button that rewrites your post</string>
+    <string name="piko_newx_hide_composer_live_title">Hide Live when writing a post</string>
+    <string name="piko_newx_hide_composer_live_summary">Removes the button that starts a live video</string>
+    <string name="piko_newx_quieter_notifications_title">Quieter notifications</string>
+    <string name="piko_newx_quieter_notifications_summary">Keeps replies, mentions, likes, follows and messages. Drops recommended posts, topics, news and ads.</string>
+    <string name="piko_newx_update_notice_title">Tell me about updates</string>
+    <string name="piko_newx_update_notice_summary">Shows a line here when a new version of Larry is out. Looks on GitHub at most once a day, when you open these settings.</string>
+    <string name="piko_newx_update_notice_text">Larry %1$s is out. You have %2$s. Tap to see what is new.</string>
     <string name="piko_newx_compact_header_title">Compact header</string>
     <string name="piko_newx_compact_header_summary">Makes the top bar and its tabs smaller</string>
     <string name="morphe_settings_import_reset">X settings reset to defaults</string>
