@@ -1,6 +1,7 @@
 package app.morphe.extension.newx.settings;
 
 import android.content.Intent;
+import android.os.Bundle;
 
 import androidx.annotation.Nullable;
 
@@ -14,6 +15,12 @@ import app.morphe.extension.newx.misc.UpdateFont;
  * only handles the results of the NewX features launched from its screens.
  */
 public final class NewXSettingsActivity extends PikoSettingsActivity {
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        UpdateNotice.attach(this);
+    }
+
     @Override
     protected void onUnhandledActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
         if (FeatureSwitchImportExport.handleActivityResult(this, requestCode, resultCode, data)) {

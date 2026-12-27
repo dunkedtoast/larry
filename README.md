@@ -24,6 +24,7 @@ Everything here is new compared with [piko](https://github.com/crimera/piko) 3.1
 
 - No Grok icons on posts, including translated ones
 - Download button only on opened posts with media
+- No Grok or Live button when you write a post
 - No "Add" tab or blue dot on Home
 - Likes and Bookmarks instead of History
 
@@ -32,6 +33,7 @@ Everything here is new compared with [piko](https://github.com/crimera/piko) 3.1
 - A video that ends plays again instead of moving on to the next one
 - Nag shield: X cannot turn on paywalls, Premium offers, boost buttons or repeated notification prompts
 - Hides engagement bait
+- Quieter notifications: replies, mentions, likes, follows and messages stay, and recommended posts, topics, news and ads go
 - Optional daily time limit reminder
 - Keyword filters also accept regular expressions
 
@@ -45,6 +47,7 @@ Everything here is new compared with [piko](https://github.com/crimera/piko) 3.1
 - The screen stays on while you read
 - Undo and redo while you write
 - Profile tabs that stay visible
+- A line in the settings when a new version of Larry is out
 
 **Smaller app**
 
@@ -101,6 +104,10 @@ It installs beside the official app.
 
 - Google login does not work. Use a username and password.
 - X does not allow modified apps, so use it at your own risk.
+
+## Checking a new version of X
+
+`scripts/check_version.py X.apkm` tries every patch on a new version of X and lists what broke. See the top of the file for what it needs.
 
 ## Credits
 

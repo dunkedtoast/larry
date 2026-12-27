@@ -2,6 +2,7 @@
 
 - No Grok or Live button in the toolbar where you write a post. Each has a switch
 - Quieter notifications: no more recommended posts, topics, news and ads
+- A line in the settings tells you when a new version of Larry is out
 
 # 1.2.0 (2026-12-27)
 
