@@ -5,6 +5,7 @@
 - The dislike button is hidden by default. "Inline actions to hide" in the settings brings it back
 - Sheets stay solid on screens without anything to blur. In 1.1.0 the text behind "Who can reply?" showed through
 - Nag shield: X can no longer turn on paywalls, Premium offers, boost buttons or repeated notification prompts from its servers
+- Less tracking: Google Analytics, crash reports to Google and Sentry, and Braze marketing messages are off, and X no longer asks for your advertising ID, calendar or phone state
 
 # 1.1.0 (2026-12-27)
 
