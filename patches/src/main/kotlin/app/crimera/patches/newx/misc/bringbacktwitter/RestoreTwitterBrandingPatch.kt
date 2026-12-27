@@ -471,15 +471,17 @@ val bringBackTwitterPatch =
                 }
             }
 
-            resourceXmlOrNull("res/drawable/\$splash_screen_icon_animated__0.xml")?.use { animatedSplash ->
-                val birdPath =
-                    resourceXml("res/drawable/splash_screen_icon.xml").use { doc ->
-                        doc.elements("path").firstOrNull()?.let { it.attribute("android:pathData").orEmpty() }
-                    }
-                if (birdPath != null) {
-                    animatedSplash.elements("path").firstOrNull()?.setAttribute("android:pathData", birdPath)
-                }
-            }
+            // The bird draws itself, fills in, and then holds still.
+            copyResources(
+                "twitter/bringbacktwitter",
+                ResourceGroup(
+                    "drawable",
+                    "larry_splash_bird.xml",
+                    "larry_splash_fill.xml",
+                    "larry_splash_line.xml",
+                    "splash_screen_icon_animated.xml",
+                ),
+            )
 
             // Replace splash icon & colors
             resourceXmlOrNull("res/values/styles.xml")?.use { styles ->

@@ -8,6 +8,7 @@
 - Less tracking: Google Analytics, crash reports to Google and Sentry, and Braze marketing messages are off, and X no longer asks for your advertising ID, calendar or phone state
 - 12 MB smaller without the scanner that reads text in pictures sent to Grok
 - Three features that X left switched off: the screen stays on while you read, undo and redo while writing, and profile tabs that stay visible. Each has a switch
+- The bird draws itself on the opening screen
 
 # 1.1.0 (2026-12-27)
 
