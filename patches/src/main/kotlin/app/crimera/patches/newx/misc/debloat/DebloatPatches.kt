@@ -39,6 +39,31 @@ val removeIdentityChecksPatch =
         }
     }
 
+/** Reads the text in pictures. Only uploads to Grok use it. */
+private val TEXT_SCANNER_FILES =
+    listOf(
+        Regex("""lib/[^/]+/libmlkit_google_ocr_pipeline\.so"""),
+        Regex("""assets/mlkit-google-ocr-models/.*"""),
+    )
+
+@Suppress("unused")
+val removeTextScannerPatch =
+    patch(
+        name = "NewX: Remove Grok's text scanner",
+        description = "Removes the scanner that reads text in pictures you send to Grok, to make the app 12 MB smaller.",
+    ) {
+        unsupportedOnMount()
+        compatibleWith(COMPATIBILITY_NEW_X)
+        category("NewX patches")
+
+        execute {
+            val files = (listApkEntries("lib/") + listApkEntries("assets/")).filter { path -> TEXT_SCANNER_FILES.any { it.matches(path) } }
+            if (files.isEmpty()) throw PatchException("NewX has no text scanner files")
+            files.forEach { deleteResource(it) }
+            Logger.getLogger("Debloat").info("Removed ${files.size} text scanner files")
+        }
+    }
+
 @Suppress("unused")
 val removeLanguagesPatch =
     patch(
