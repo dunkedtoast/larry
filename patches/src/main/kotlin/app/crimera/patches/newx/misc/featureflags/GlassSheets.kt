@@ -9,6 +9,7 @@ import app.crimera.patches.newx.utils.Constants.EXTENSION_PACKAGE
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.instructions
 import app.morphe.patcher.patch.PatchException
+import app.morphe.patcher.patch.classDefBy
 import app.morphe.patcher.patch.classDefForEach
 import app.morphe.patcher.patch.mutableClassDefBy
 import app.morphe.patcher.string
@@ -77,6 +78,17 @@ internal fun patchGlassSheets(effectResult: String) {
         newInstance(0, state)
         invokeDirect(methodReference("$state-><init>()V"), 0)
         returnObject(0)
+    }
+    val content = requireExactlyOne(
+        "NewX blur source content",
+        classDefBy(state).fields.filter { field ->
+            field.type.startsWith("Landroidx/compose/runtime/snapshots/") && "Ljava/util/List;" in classDefBy(field.type).interfaces
+        },
+    )
+    extension.replaceBridge("content", ANY, "Ljava/util/List;") { bridge ->
+        checkCast(bridge.p0Register, state)
+        iget(bridge.p0Register, bridge.p0Register, content)
+        returnObject(bridge.p0Register)
     }
     extension.replaceBridge("markSource", "$ANY${ANY}F", ANY, additionalRegisters = 1) { bridge ->
         val modifier = bridge.p0Register

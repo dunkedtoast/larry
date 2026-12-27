@@ -3,6 +3,7 @@
 - No Grok icon in front of "Translated from" on posts
 - The Add tab and its blue dot are gone from Home. A switch in Timeline tabs brings them back
 - The dislike button is hidden by default. "Inline actions to hide" in the settings brings it back
+- Sheets stay solid on screens without anything to blur. In 1.1.0 the text behind "Who can reply?" showed through
 
 # 1.1.0 (2026-12-27)
 

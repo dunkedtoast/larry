@@ -3,6 +3,9 @@ package app.morphe.extension.newx.misc;
 import app.morphe.extension.crimera.settings.SettingsRegistry;
 import app.morphe.extension.newx.settings.NewXLogger;
 
+import java.util.Collections;
+import java.util.List;
+
 import kotlin.jvm.functions.Function1;
 
 /** Gives bottom sheets the glass of X's bottom bar, with a live blur of the screen behind them. */
@@ -20,6 +23,8 @@ public final class GlassSheet {
     private static int sheets;
     /** True while a sheet asks for its glass, all on the main thread. */
     private static boolean painting;
+    /** Whether the sheet that was painted last has content to blur. */
+    private static boolean blurs;
     private static Object openState;
     private static Object blurSource;
     private static Boolean enabled;
@@ -68,12 +73,18 @@ public final class GlassSheet {
     /** Injection point: the sheet's shape, already clipped. */
     public static Object paint(Object modifier, Object shape, Object composer, long color) {
         if (!isGlass(shape, color)) return modifier;
+        Object source = blurSource();
+        Object painted;
         painting = true;
         try {
-            return glass(modifier, blurSource(), shape, composer);
+            // Asked for even when it is not used, because Compose needs the same calls every time.
+            painted = glass(modifier, source, shape, composer);
         } finally {
             painting = false;
         }
+        // Read inside the composition, so that the sheet follows when content to blur comes or goes.
+        blurs = !content(source).isEmpty();
+        return blurs ? painted : modifier;
     }
 
     /** Injection point: the corner sizes that a sheet which opens to full screen is about to use. */
@@ -91,9 +102,12 @@ public final class GlassSheet {
         return painting ? SHEET_TINT : stock;
     }
 
-    /** Injection point: a faint frost on the glass replaces the sheet's solid color. */
+    /**
+     * Injection point, right after the sheet is painted: a faint frost on the glass replaces the sheet's solid color.
+     * Without anything to blur the text behind would show through, so the solid color stays.
+     */
     public static long color(Object shape, long stock) {
-        return isGlass(shape, stock) ? FROST : stock;
+        return isGlass(shape, stock) && blurs ? FROST : stock;
     }
 
     private static boolean isGlass(Object shape, long color) {
@@ -123,6 +137,11 @@ public final class GlassSheet {
     /** Replaced by the patch. */
     public static Object trayShape(Object corners) {
         return null;
+    }
+
+    /** Replaced by the patch: everything on screen that this source can blur. */
+    public static List<?> content(Object source) {
+        return Collections.emptyList();
     }
 
     /** Replaced by the patch. */
