@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-26T19:33:17",
-  "description": "Smaller app, glass sheets, a new loading animation, and videos that stay put. Supports X 12.54.3-prod.01.",
-  "download_url": "https://github.com/dunkedtoast/larry/releases/download/v1.1.0/patches-1.1.0.mpp",
-  "version": "1.1.0"
+  "created_at": "2026-12-27T05:40:17",
+  "description": "Nag shield, less tracking, a bird that draws itself, and a fix for see-through sheets. Supports X 12.54.3-prod.01.",
+  "download_url": "https://github.com/dunkedtoast/larry/releases/download/v1.2.0/patches-1.2.0.mpp",
+  "version": "1.2.0"
 }
