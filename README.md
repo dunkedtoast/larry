@@ -8,30 +8,84 @@ A calmer X app for Android, with the old Twitter look.
 
 **[Download the latest build](https://github.com/dunkedtoast/larry/releases/latest)**
 
-## What's different
+## What Larry adds
 
-- No ads
-- No Grok in the bottom bar or on posts, and no dislike button
-- Nag shield: X cannot turn on paywalls, Premium offers, boost buttons or repeated notification prompts
-- No Google Analytics, Sentry crash reports or Braze marketing, and no access to your advertising ID
-- Glass bottom bar that never collapses, with the new post button beside it
+Everything here is new compared with [piko](https://github.com/crimera/piko) 3.13.0, which Larry is based on.
+
+**Look**
+
+- Glass bottom bar that never shrinks, with the new post button beside it. It moves to the middle when there is no button, and hides while you reply
 - Glass retweet, share and post menu sheets
-- Smaller header with the Twitter bird, which lights up while the timeline refreshes
-- Videos stay put: swiping up or reaching the end no longer jumps to the next one
-- Download button on opened posts with media
-- Short sidebar without Premium, Calls, Creator Studio and bots
+- Smaller header and tabs
+- Twitter bird in the header, with a light that runs around it while the timeline refreshes
+- A bird that draws itself when the app opens
+
+**Less clutter**
+
+- No Grok icons on posts, including translated ones
+- Download button only on opened posts with media
+- No "Add" tab or blue dot on Home
 - Likes and Bookmarks instead of History
-- Twitter name and icon, and a bird that draws itself when the app opens
-- The screen stays on while you read, and the composer has undo and redo
-- About 25 MB smaller than X, without the identity check and text scanner files. The optional "Remove languages" patch saves about 26 MB more
 
-Optional, in **Settings and privacy > Larry Settings**:
+**Calmer**
 
-- Hide engagement bait, AI-generated posts, or posts with words you choose
-- Daily time limit reminder
-- Default video speed and reply sorting
-- Bookmark folders, translation, fonts and themes
-- Choose what is in the bottom bar, sidebar and tabs
+- A video that ends plays again instead of moving on to the next one
+- Nag shield: X cannot turn on paywalls, Premium offers, boost buttons or repeated notification prompts
+- Hides engagement bait
+- Optional daily time limit reminder
+- Keyword filters also accept regular expressions
+
+**Privacy**
+
+- No Google Analytics, Sentry crash reports or Braze marketing
+- No access to your advertising ID, calendar or phone state
+
+**Extras**
+
+- The screen stays on while you read
+- Undo and redo while you write
+- Profile tabs that stay visible
+
+**Smaller app**
+
+- About 25 MB smaller than X, without the identity check files and Grok's text scanner
+- The optional "Remove languages" patch saves about 26 MB more
+
+## What Larry sets differently
+
+piko has these too, with other defaults. You can change most of them in **Settings and privacy > Larry Settings**.
+
+- Twitter name and icon, and installing beside the official app, are on
+- Swiping up on a video does not open the next one
+- The dislike button and the Grok button on profiles are hidden
+- Premium, Calls, Creator Studio, Help Center and Grok bots are hidden from the sidebar, and Grok from the bottom bar
+- Settings and bookmark folders are not in the sidebar
+- X's original colors instead of high contrast
+
+## What comes from piko
+
+Larry would not exist without piko. All of this is piko's work:
+
+- Ad removal
+- Media downloads
+- Bookmark folders
+- Translation
+- Hiding AI-generated posts, and filtering by topic or keyword
+- Fonts, themes and reply sorting
+- Editors for the sidebar, bottom bar and profile tabs
+
+These were open pull requests to piko when Larry added them:
+
+- Default video speed, by yuuouu
+- Keep your place on Home, by MtndaleRedneck (off by default in Larry)
+- Notifications and links that open the post itself, by oviron
+- Several filter phrases at once, and fixes for crash logs and verified account filtering, by Majkey25
+
+## What Larry leaves out
+
+- All patches for Instagram and the old Twitter app
+- 11 options: customizing the media menu and the post menu, disabling blur, native text selection, showing poll results, and hiding the Spaces bar, compose button, post author buttons, post dividers, reply bar and tabs bar
+- Two debugging patches
 
 ## Install
 
@@ -50,6 +104,6 @@ It installs beside the official app.
 
 ## Credits
 
-Based on [piko](https://github.com/crimera/piko) by crimera and contributors, and built with [Morphe](https://morphe.software). Includes open piko pull requests by oviron, Majkey25, MtndaleRedneck and yuuouu.
+Based on [piko](https://github.com/crimera/piko) by crimera and contributors, and built with [Morphe](https://morphe.software).
 
 Not affiliated with X Corp., piko or Morphe. Licensed under the [GPLv3](LICENSE); see [NOTICE](NOTICE).
