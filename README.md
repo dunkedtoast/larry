@@ -11,7 +11,9 @@ A calmer X app for Android, with the old Twitter look.
 ## What's different
 
 - No ads
-- No Grok in the bottom bar or on posts
+- No Grok in the bottom bar or on posts, and no dislike button
+- Nag shield: X cannot turn on paywalls, Premium offers, boost buttons or repeated notification prompts
+- No Google Analytics, Sentry crash reports or Braze marketing, and no access to your advertising ID
 - Glass bottom bar that never collapses, with the new post button beside it
 - Glass retweet, share and post menu sheets
 - Smaller header with the Twitter bird, which lights up while the timeline refreshes
@@ -19,8 +21,9 @@ A calmer X app for Android, with the old Twitter look.
 - Download button on opened posts with media
 - Short sidebar without Premium, Calls, Creator Studio and bots
 - Likes and Bookmarks instead of History
-- Twitter name, icon and opening screen
-- About 13 MB smaller than X, without the identity check files. The optional "Remove languages" patch saves about 26 MB more
+- Twitter name and icon, and a bird that draws itself when the app opens
+- The screen stays on while you read, and the composer has undo and redo
+- About 25 MB smaller than X, without the identity check and text scanner files. The optional "Remove languages" patch saves about 26 MB more
 
 Optional, in **Settings and privacy > Larry Settings**:
 

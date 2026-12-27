@@ -1,14 +1,14 @@
-# Unreleased
+# 1.2.0 (2026-12-27)
 
+- Nag shield: X can no longer turn on paywalls, Premium offers, boost buttons or repeated notification prompts from its servers
+- Less tracking: Google Analytics, crash reports to Google and Sentry, and Braze marketing messages are off, and X no longer asks for your advertising ID, calendar or phone state
+- The bird draws itself on the opening screen
+- Three features that X left switched off: the screen stays on while you read, undo and redo while writing, and profile tabs that stay visible. Each has a switch
+- Sheets stay solid on screens without anything to blur. In 1.1.0 the text behind "Who can reply?" showed through
 - No Grok icon in front of "Translated from" on posts
 - The Add tab and its blue dot are gone from Home. A switch in Timeline tabs brings them back
 - The dislike button is hidden by default. "Inline actions to hide" in the settings brings it back
-- Sheets stay solid on screens without anything to blur. In 1.1.0 the text behind "Who can reply?" showed through
-- Nag shield: X can no longer turn on paywalls, Premium offers, boost buttons or repeated notification prompts from its servers
-- Less tracking: Google Analytics, crash reports to Google and Sentry, and Braze marketing messages are off, and X no longer asks for your advertising ID, calendar or phone state
 - 12 MB smaller without the scanner that reads text in pictures sent to Grok
-- Three features that X left switched off: the screen stays on while you read, undo and redo while writing, and profile tabs that stay visible. Each has a switch
-- The bird draws itself on the opening screen
 
 # 1.1.0 (2026-12-27)
 
