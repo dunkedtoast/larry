@@ -372,6 +372,11 @@ public final class FeatureSwitchStore {
             T resolved = (T) override.value;
             return resolved;
         }
+        if (type == ValueType.BOOLEAN && HiddenFeatures.isOn(key)) {
+            @SuppressWarnings("unchecked")
+            T on = (T) Boolean.TRUE;
+            return on;
+        }
         OverrideValue patchOverride = PATCH_OVERRIDES.get(key);
         if (patchOverride == null || patchOverride.type != type || !expectedType.isInstance(patchOverride.value)) {
             return currentValue;

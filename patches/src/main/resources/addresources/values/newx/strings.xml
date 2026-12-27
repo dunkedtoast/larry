@@ -510,6 +510,12 @@
     <string name="piko_newx_hide_post_grok_summary">Removes the Grok icons and buttons from posts</string>
     <string name="piko_newx_download_only_opened_title">Download icon only on opened posts</string>
     <string name="piko_newx_download_only_opened_summary">Hides the download icon in timelines and replies. Open a post with media to download it.</string>
+    <string name="piko_newx_keep_screen_on_title">Keep the screen on while reading</string>
+    <string name="piko_newx_keep_screen_on_summary">Stops the screen from turning off while you read. It still turns off when you leave the phone alone for a while.</string>
+    <string name="piko_newx_composer_undo_title">Undo and redo while writing</string>
+    <string name="piko_newx_composer_undo_summary">Adds undo and redo buttons when you write a post</string>
+    <string name="piko_newx_sticky_profile_tabs_title">Keep profile tabs visible</string>
+    <string name="piko_newx_sticky_profile_tabs_summary">The tabs on a profile stay at the top while you scroll</string>
     <string name="piko_newx_compact_header_title">Compact header</string>
     <string name="piko_newx_compact_header_summary">Makes the top bar and its tabs smaller</string>
     <string name="morphe_settings_import_reset">X settings reset to defaults</string>
